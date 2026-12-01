@@ -1,0 +1,12 @@
+taxonomy_class,new_class,APFD and variants,APFDc (cost-cognizant),Coverage-rate (APxC),"Fault detection (counts, rates, loss)",Safety / inclusiveness,Suite size / reduction,Coverage,Time / cost,"Prediction quality (P/R/F1, accuracy)",MO quality indicator,Other
+Coverage-Based,0,2,1,1,6,1,9,3,8,1,2,5
+Delta-based,0,0,0,0,0,0,0,0,0,0,0,0
+Context-based,0,0,0,0,0,0,0,0,0,0,0,0
+Logic-based,0,0,0,0,0,0,0,0,0,0,0,0
+Invariant-based,0,0,0,0,0,0,0,0,0,0,0,0
+Requirement-Based,0,0,0,0,1,0,3,2,1,1,0,2
+Model-Based,0,0,0,0,0,0,0,0,0,0,0,0
+Cost-Aware,0,4,1,1,8,1,13,7,17,2,2,9
+Distribution-Based,0,0,1,0,2,0,4,1,1,0,0,3
+Others,0,0,1,0,2,0,2,0,0,0,0,1
+Similarity-based,1,0,0,0,1,0,1,0,1,0,0,0

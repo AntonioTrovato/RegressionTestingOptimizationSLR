@@ -3,8 +3,8 @@
 Write the extracted data (extraction_results.json) into DataExtraction.xlsx and build the document
 of new taxonomy classes (NewTaxonomyClasses.docx).
 
-New columns (E..L): optimization class | taxonomy class | algorithm family | objectives |
-                    reproducibility | sut | leveraged feature | evaluation metric
+New columns (E..M): optimization class | taxonomy class | algorithm family | objectives |
+                    reproducibility | sut | leveraged feature | evaluation metric | industrial collaboration
 
 Taxonomy cell convention: an existing class is written as just its name. A class that is NEW
 (not in the Yoo & Harman taxonomy) is written as "Name: description" in the first row (top to bottom)
@@ -46,6 +46,7 @@ COLUMNS = [  # (header, json key, width)
     ("sut", "sut", 60),
     ("leveraged feature", "leveraged feature", 40),
     ("evaluation metric", "evaluation metric", 34),
+    ("industrial collaboration", "industrial_collaboration", 14),
 ]
 FIRST_COL = 5  # E
 CLASS_ORDER = ["prioritization", "selection", "minimization"]

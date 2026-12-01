@@ -1,0 +1,161 @@
+{
+ "coverage based regression test case selection minimization and prioritization a case study on an industrial system": {
+  "author": "Di Nardo, Daniel and Alshahwan, Nadia and Briand, Lionel and Labiche, Yvan",
+  "doi": "10.1002/stvr.1572",
+  "source": "crossref"
+ },
+ "test case prioritization ant algorithm with faults severity": {
+  "author": "Vescan, Andreea and Pintea, Camelia-M and Pop, Petrică C",
+  "doi": "10.1093/jigpal/jzaa061",
+  "source": "crossref"
+ },
+ "multiobjective test case prioritization using test case effectiveness multicriteria scoring method": {
+  "author": "Samad, Ali and Mahdin, Hairulnizam Bin and Kazmi, Rafaqat and Ibrahim, Rosziati and Baharum, Zirawani",
+  "doi": "10.1155/2021/9988987",
+  "source": "crossref"
+ },
+ "bridging the model to code abstraction gap with fuzzy logic in model based regression test selection": {
+  "author": "Cazzola, Walter and Ghosh, Sudipto and Al-Refai, Mohammed and Maurina, Gabriele",
+  "doi": "10.1007/s10270-021-00899-6",
+  "source": "crossref"
+ },
+ "a cost aware test suite minimization approach using tap measure and greedy search algorithm": {
+  "author": "Sugave, Shounak and Patil, Suhas and Reddy, B",
+  "doi": "10.22266/ijies2017.0831.07",
+  "source": "crossref"
+ },
+ "a hybrid approach of clustering and time aware based novel test case prioritization technique": {
+  "author": "Chaurasia, Geetanjali and Agarwal, Sonali",
+  "doi": "10.14257/ijdta.2016.9.4.02",
+  "source": "crossref"
+ },
+ "test case prioritization based on fault sensitivity analysis using ranked nsga 2": {
+  "author": "Garg, Kamal and Shekhar, Shashi",
+  "doi": "10.1007/s41870-024-01868-0",
+  "source": "crossref"
+ },
+ "analysis and assessment of weighted combinatorial criterion for test suite reduction": {
+  "author": "Chiang, Chi‐Lun and Huang, Chin‐Yu and Chiu, Chang‐Yu and Chen, Kai‐Wen and Lee, Chen‐Hua",
+  "doi": "10.1002/qre.2984",
+  "source": "crossref"
+ },
+ "location based test case prioritization for software embedded in mobile devices using the law of gravitation": {
+  "author": "Wang, Xiaolin and Zeng, Hongwei and Gao, Honghao and Miao, Huaikou and Lin, Weiwei",
+  "doi": "10.1155/2019/9083956",
+  "source": "crossref"
+ },
+ "multi objective adapted binary bat for test suite reduction": {
+  "author": "Reda, Nagwa and Hamdy, Abeer and A. Rashed, Essam",
+  "doi": "10.32604/iasc.2022.019669",
+  "source": "crossref"
+ },
+ "div tbat algorithm for test suite reduction in software testing": {
+  "author": "Rushikesh Sugave, Shounak and Patil, Suhas Haribhau and Eswara Reddy, B.",
+  "doi": "10.1049/iet-sen.2017.0130",
+  "source": "crossref"
+ },
+ "model based test case prioritization using cluster analysis a soft computing approach": {
+  "author": "GÖKÇE, Nida and BELLİ, Fevzi and EMİNLİ, Mübariz and DİNÇER, Bekir Taner",
+  "doi": "10.3906/elk-1209-109",
+  "source": "crossref"
+ },
+ "regression test cases prioritization using clustering and code change relevance": {
+  "author": "Haraty, Ramzi A. and Mansour, Nashat and Moukahal, Lama and Khalil, Iman",
+  "doi": "10.1142/s0218194016500248",
+  "source": "crossref"
+ },
+ "fuzzy expert system based test cases prioritization from uml state machine diagram using risk information": {
+  "author": "Rhmann, Wasiur and Saxena, Vipin",
+  "doi": "10.5815/ijmsc.2017.01.02",
+  "source": "crossref"
+ },
+ "similarity based regression test case prioritization": {
+  "author": "Wang, Rongcun and Jiang, Shujuan and Chen, Deng",
+  "doi": "10.18293/seke2015-115",
+  "source": "crossref"
+ },
+ "regression test cases selection for object oriented programs based on affected statements": {
+  "author": "Musa, Samaila and Sultan, Abu Bakar Md and Abd-Ghani, Abdul Azim Bin and Baharom, Salmi",
+  "doi": "10.14257/ijseia.2015.9.10.10",
+  "source": "crossref"
+ },
+ "a systematic literature review on test case prioritization techniques": {
+  "author": "Singh, Harendra and Singh, Laxman and Tiwari, Shailesh",
+  "doi": "10.4018/ijsi.312263",
+  "source": "crossref"
+ },
+ "coverage based clustering and scheduling approach for test case prioritization": {
+  "author": "FU, Wenhao and YU, Huiqun and FAN, Guisheng and JI, Xiang",
+  "doi": "10.1587/transinf.2016edp7356",
+  "source": "crossref"
+ },
+ "survey on prioritizing test cases in various levels of the software development life cycle": {
+  "author": "Nayak, Gayatri and Ray, Mitrabinda",
+  "doi": "10.4018/ijitpm.2021010101",
+  "source": "crossref"
+ },
+ "version specific test case prioritization approach based on artificial neural network": {
+  "author": "Jahan, Hosney and Feng, Ziliang and Mahmud, S.M. Hasan and Dong, Penglin",
+  "doi": "10.3233/jifs-181998",
+  "source": "crossref"
+ },
+ "cost cognizant history based prioritization of test case for regression testing": {
+  "author": "Tulasiraman, Megala and Kalimuthu, Vivekanandan",
+  "doi": "10.22266/ijies2018.0228.23",
+  "source": "crossref"
+ },
+ "ants optimization for minimal test case selection and prioritization as to reduce the cost of regression testing": {
+  "author": "Sethi, Neha and Rani, Shaveta and Singh, Paramjeet",
+  "doi": "10.5120/17620-8337",
+  "source": "crossref"
+ },
+ "test case prioritization techniques in software regression testing an overview": {
+  "author": "Technology, Karachi, Pakistan} and et al., Qasim",
+  "doi": "10.21833/ijaas.2021.05.012",
+  "source": "crossref"
+ },
+ "regression test suite reduction using an hybrid technique based on bco and genetic algorithm": {
+  "author": "Suri, Bharti and Mangal, Isha and Srivastava, Varun",
+  "doi": "10.47893/ijcsi.2013.1113",
+  "source": "crossref"
+ },
+ "an environment adaptation agent of reinforcement learning in continuous integration test case prioritization": {
+  "author": "Li, Zheng and Liu, Jiping and Xu, Shunqing and Liu, Hengyuan and Liu, Yong",
+  "doi": "10.1142/s0218194025500792",
+  "source": "crossref"
+ },
+ "a new effective test case prioritization for regression testing based on prioritization algorithm": {
+  "author": "Muthusamy, Thillaikarasi and K, Seetharaman.",
+  "doi": "10.5120/ijais14-451081",
+  "source": "crossref"
+ },
+ "a novel test case prioritization method based on problems of numerical software code statement defect prediction": {
+  "author": "Shao, Yuanxun and Liu, Bin and Wang, Shihai and Xiao, Peng",
+  "doi": "10.17531/ein.2020.3.4",
+  "source": "crossref"
+ },
+ "analyzing model dependencies for rule based regression test selection": {
+  "author": "Farooq, Qurat-ul-ann and Lehnert, Steffen and Riebisch, Matthias",
+  "source": "first page of the pdf"
+ },
+ "regression test suite minimization using modified artificial ecosystem optimization algorithm": {
+  "author": "Verma, Abhishek Singh and Choudhary, Ankur and Tiwari, Shailesh",
+  "source": "first page of the pdf"
+ },
+ "an application of adaptive random sequence in test case prioritization": {
+  "author": "Zhang, Xiaofang and Chen, Tsong Yueh and Liu, Huai",
+  "source": "first page of the pdf"
+ },
+ "a multi objective technique for test suite reduction": {
+  "author": "Marchetto, Alessandro and Islam, Md. Mahfuzul and Susi, Angelo and Scanniello, Giuseppe",
+  "source": "first page of the pdf"
+ },
+ "an improved deep learning based test case prioritization using deep reinforcement learning": {
+  "author": "Shankar, Ramakrishnan and Sridhar, Devarajan",
+  "source": "first page of the pdf"
+ },
+ "test suite reduction using hgs based heuristic approach": {
+  "author": "Gladston, Angelin and Nehemiah, H. Khanna and Narayanasamy, P. and Kannan, A.",
+  "source": "first page of the pdf"
+ }
+}

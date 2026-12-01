@@ -1,0 +1,2422 @@
+{
+ "segment based test case prioritization a multi objective approach": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Huynh, Hieu and Pham, Nhu and Nguyen, Tien N. and Nguyen, Vu",
+   "title": "Segment-Based Test Case Prioritization: A Multi-objective Approach",
+   "year": "2024",
+   "booktitle": "Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis",
+   "publisher": "ACM",
+   "pages": "1149--1160",
+   "doi": "10.1145/3650212.3680349"
+  }
+ },
+ "exploring better black box test case prioritization via log analysis": {
+  "type": "article",
+  "fields": {
+   "author": "Chen, Zhichao and Chen, Junjie and Wang, Weijing and Zhou, Jianyi and Wang, Meng and Chen, Xiang and Zhou, Shan and Wang, Jianmin",
+   "title": "Exploring Better Black-Box Test Case Prioritization via Log Analysis",
+   "year": "2023",
+   "journal": "ACM Transactions on Software Engineering and Methodology",
+   "volume": "32",
+   "number": "3",
+   "pages": "1--32",
+   "doi": "10.1145/3569932"
+  }
+ },
+ "on the effectiveness of data balancing techniques in the context of ml based test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Mendoza, Jediael and Mycroft, Jason and Milbury, Lyam and Kahani, Nafiseh and Jaskolka, Jason",
+   "title": "On the effectiveness of data balancing techniques in the context of ML-based test case prioritization",
+   "year": "2022",
+   "booktitle": "Proceedings of the 18th International Conference on Predictive Models and Data Analytics in Software Engineering",
+   "publisher": "ACM",
+   "pages": "72--81",
+   "doi": "10.1145/3558489.3559073"
+  }
+ },
+ "a configurable test case prioritization technique for early fault detection and low test case spreading": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Torres, Wesley and Alves, Everton and Machado, Patricia",
+   "title": "A Configurable Test Case Prioritization Technique for Early Fault Detection and Low Test Case Spreading",
+   "year": "2022",
+   "booktitle": "Proceedings of the XXXVI Brazilian Symposium on Software Engineering",
+   "publisher": "ACM",
+   "pages": "178--187",
+   "doi": "10.1145/3555228.3555231"
+  }
+ },
+ "test case prioritization based on neural networks classification": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Tiutin, Cristina-Maria and Vescan, Andreea",
+   "title": "Test case prioritization based on neural networks classification",
+   "year": "2022",
+   "booktitle": "Proceedings of the 2nd ACM International Workshop on AI and Software Testing/Analysis",
+   "publisher": "ACM",
+   "pages": "9--16",
+   "doi": "10.1145/3536168.3543300"
+  }
+ },
+ "black box test case selection by relating code changes with previously fixed defects": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Çıngıl, Tutku and Sözer, Hasan",
+   "title": "Black-box Test Case Selection by Relating Code Changes with Previously Fixed Defects",
+   "year": "2022",
+   "booktitle": "The International Conference on Evaluation and Assessment in Software Engineering 2022",
+   "publisher": "ACM",
+   "pages": "30--39",
+   "doi": "10.1145/3530019.3530023"
+  }
+ },
+ "a systematic literature review on test case prioritization in combinatorial testing": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Abdul Manan, Muhammad Syafiq and Abang Jawawi, Dayang Norhayati and Ahmad, Johanna",
+   "title": "A Systematic Literature Review on Test Case Prioritization in Combinatorial Testing",
+   "year": "2022",
+   "booktitle": "2021 The 5th International Conference on Algorithms, Computing and Systems",
+   "publisher": "ACM",
+   "pages": "55--61",
+   "doi": "10.1145/3490700.3490710"
+  }
+ },
+ "dynamic time window based reward for reinforcement learning in continuous integration testing": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Pan, Chaoyue and Yang, Yang and Li, Zheng and Guo, Junxia",
+   "title": "Dynamic Time Window based Reward for Reinforcement Learning in Continuous Integration Testing",
+   "year": "2021",
+   "booktitle": "12th Asia-Pacific Symposium on Internetware",
+   "publisher": "ACM",
+   "pages": "189--198",
+   "doi": "10.1145/3457913.3457930"
+  }
+ },
+ "on the use of evolutionary algorithms for test case prioritization in regression testing considering requirements dependencies": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Vescan, Andreea and Chisalita-Cretu, Camelia and Serban, Camelia and Diosan, Laura",
+   "title": "On the use of evolutionary algorithms for test case prioritization in regression testing considering requirements dependencies",
+   "year": "2021",
+   "booktitle": "Proceedings of the 1st ACM International Workshop on AI and Software Testing/Analysis",
+   "publisher": "ACM",
+   "pages": "1--8",
+   "doi": "10.1145/3464968.3468407"
+  }
+ },
+ "an extensive study on multi priority algorithm in test case prioritization and reduction": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Li, Longbo and Zhou, Yanhui and Yuan, Yuan and Wu, Shenghua",
+   "title": "An Extensive Study on Multi-Priority Algorithm in Test Case Prioritization and Reduction",
+   "year": "2021",
+   "booktitle": "2021 2nd Asia Service Sciences and Software Engineering Conference",
+   "publisher": "ACM",
+   "pages": "48--57",
+   "doi": "10.1145/3456126.3456135"
+  }
+ },
+ "gasser genetic algorithm for test suite reduction": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Coviello, Carmen and Romano, Simone and Scanniello, Giuseppe and Antoniol, Giuliano",
+   "title": "GASSER: Genetic Algorithm for teSt Suite Reduction",
+   "year": "2020",
+   "booktitle": "Proceedings of the 14th ACM / IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM)",
+   "publisher": "ACM",
+   "pages": "1--6",
+   "doi": "10.1145/3382494.3422157"
+  }
+ },
+ "a time window based reinforcement learning reward for test case prioritization in continuous integration": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Wu, Zhaolin and Yang, Yang and Li, Zheng and Zhao, Ruilian",
+   "title": "A Time Window based Reinforcement Learning Reward for Test Case Prioritization in Continuous Integration",
+   "year": "2019",
+   "booktitle": "Proceedings of the 11th Asia-Pacific Symposium on Internetware",
+   "publisher": "ACM",
+   "pages": "1--6",
+   "doi": "10.1145/3361242.3361258"
+  }
+ },
+ "scalable approaches for test suite reduction": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Cruciani, Emilio and Miranda, Breno and Verdecchia, Roberto and Bertolino, Antonia",
+   "title": "Scalable approaches for test suite reduction",
+   "year": "2019",
+   "booktitle": "2019 IEEE/ACM 41st International Conference on Software Engineering (ICSE)",
+   "publisher": "IEEE",
+   "pages": "419--429",
+   "doi": "10.1109/icse.2019.00055"
+  }
+ },
+ "an empirical study of inadequate and adequate test suite reduction approaches": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Coviello, Carmen and Romano, Simone and Scanniello, Giuseppe",
+   "title": "An empirical study of inadequate and adequate test suite reduction approaches",
+   "year": "2018",
+   "booktitle": "Proceedings of the 12th ACM/IEEE International Symposium on Empirical Software Engineering and Measurement",
+   "publisher": "ACM",
+   "pages": "1--10",
+   "doi": "10.1145/3239235.3240497"
+  }
+ },
+ "using controlled numbers of real faults and mutants to empirically evaluate coverage based test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Paterson, David and Kapfhammer, Gregory M. and Fraser, Gordon and McMinn, Phil",
+   "title": "Using controlled numbers of real faults and mutants to empirically evaluate coverage-based test case prioritization",
+   "year": "2018",
+   "booktitle": "Proceedings of the 13th International Workshop on Automation of Software Test",
+   "publisher": "ACM",
+   "pages": "57--63",
+   "doi": "10.1145/3194733.3194735"
+  }
+ },
+ "test suite reduction for self organizing systems a mutation based approach": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Reichstaller, André and Eberhardinger, Benedikt and Ponsar, Hella and Knapp, Alexander and Reif, Wolfgang",
+   "title": "Test suite reduction for self-organizing systems: a mutation-based approach",
+   "year": "2018",
+   "booktitle": "Proceedings of the 13th International Workshop on Automation of Software Test",
+   "publisher": "ACM",
+   "pages": "64--70",
+   "doi": "10.1145/3194733.3194739"
+  }
+ },
+ "an effective approach for regression test case selection using pareto based multi objective harmony search": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Choudhary, Ankur and Agrawal, Arun Prakash and Kaur, Arvinder",
+   "title": "An effective approach for regression test case selection using pareto based multi-objective harmony search",
+   "year": "2018",
+   "booktitle": "Proceedings of the 11th International Workshop on Search-Based Software Testing",
+   "publisher": "ACM",
+   "pages": "13--20",
+   "doi": "10.1145/3194718.3194722"
+  }
+ },
+ "prioritizing browser environments for web application test execution": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Kwon, Jung-Hyun and Ko, In-Young and Rothermel, Gregg",
+   "title": "Prioritizing Browser Environments for Web Application Test Execution",
+   "year": "2018",
+   "booktitle": "Proceedings of the 40th International Conference on Software Engineering",
+   "publisher": "ACM",
+   "pages": "468--479",
+   "doi": "10.1145/3180155.3180244"
+  }
+ },
+ "a collaborative filtering recommender system for test case prioritization in web applications": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Azizi, Maral and Do, Hyunsook",
+   "title": "A collaborative filtering recommender system for test case prioritization in web applications",
+   "year": "2018",
+   "booktitle": "Proceedings of the 33rd Annual ACM Symposium on Applied Computing",
+   "publisher": "ACM",
+   "pages": "1560--1567",
+   "doi": "10.1145/3167132.3167299"
+  }
+ },
+ "probability model based test suite reduction": {
+  "type": "article",
+  "fields": {
+   "author": "Liu, Pan and Ai, Jun and Xu, Zhenning(Jimmy)",
+   "title": "Probability Model-Based Test Suite Reduction",
+   "year": "2017",
+   "journal": "ACM SIGSOFT Software Engineering Notes",
+   "volume": "42",
+   "number": "3",
+   "pages": "1--6",
+   "doi": "10.1145/3127360.3127371"
+  }
+ },
+ "measuring the cost of regression testing in practice a study of java projects using continuous integration": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Labuschagne, Adriaan and Inozemtseva, Laura and Holmes, Reid",
+   "title": "Measuring the cost of regression testing in practice: a study of Java projects using continuous integration",
+   "year": "2017",
+   "booktitle": "Proceedings of the 2017 11th Joint Meeting on Foundations of Software Engineering",
+   "publisher": "ACM",
+   "pages": "821--830",
+   "doi": "10.1145/3106237.3106288"
+  }
+ },
+ "reinforcement learning for automatic test case prioritization and selection in continuous integration": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Spieker, Helge and Gotlieb, Arnaud and Marijan, Dusica and Mossige, Morten",
+   "title": "Reinforcement learning for automatic test case prioritization and selection in continuous integration",
+   "year": "2017",
+   "booktitle": "Proceedings of the 26th ACM SIGSOFT International Symposium on Software Testing and Analysis",
+   "publisher": "ACM",
+   "pages": "12--22",
+   "doi": "10.1145/3092703.3092709"
+  }
+ },
+ "multi objective black box test case selection for system testing": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Lachmann, Remo and Felderer, Michael and Nieke, Manuel and Schulze, Sandro and Seidl, Christoph and Schaefer, Ina",
+   "title": "Multi-objective black-box test case selection for system testing",
+   "year": "2017",
+   "booktitle": "Proceedings of the Genetic and Evolutionary Computation Conference",
+   "publisher": "ACM",
+   "pages": "1311--1318",
+   "doi": "10.1145/3071178.3071189"
+  }
+ },
+ "failure history data based test case prioritization for effective regression test": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Kim, Jeongho and Jeong, Hohyeon and Lee, Eunseok",
+   "title": "Failure history data-based test case prioritization for effective regression test",
+   "year": "2017",
+   "booktitle": "Proceedings of the Symposium on Applied Computing",
+   "publisher": "ACM",
+   "pages": "1409--1415",
+   "doi": "10.1145/3019612.3019831"
+  }
+ },
+ "fine grained test case prioritization for integration testing of delta oriented software product lines": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Lachmann, Remo and Lity, Sascha and Al-Hajjaji, Mustafa and Fürchtegott, Franz and Schaefer, Ina",
+   "title": "Fine-grained test case prioritization for integration testing of delta-oriented software product lines",
+   "year": "2016",
+   "booktitle": "Proceedings of the 7th International Workshop on Feature-Oriented Software Development",
+   "publisher": "ACM",
+   "pages": "1--10",
+   "doi": "10.1145/3001867.3001868"
+  }
+ },
+ "conc ise incremental symbolic execution of concurrent software": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Guo, Shengjian and Kusano, Markus and Wang, Chao",
+   "title": "Conc-iSE: Incremental symbolic execution of concurrent software",
+   "year": "2016",
+   "booktitle": "Proceedings of the 31st IEEE/ACM International Conference on Automated Software Engineering",
+   "publisher": "ACM",
+   "pages": "531--542",
+   "doi": "10.1145/2970276.2970332"
+  }
+ },
+ "history based dynamic test case prioritization for requirement properties in regression testing": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Wang, Xiaolin and Zeng, Hongwei",
+   "title": "History-Based Dynamic Test Case Prioritization for Requirement Properties in Regression Testing",
+   "year": "2016",
+   "booktitle": "Proceedings of the International Workshop on Continuous Software Evolution and Delivery",
+   "publisher": "ACM",
+   "pages": "41--47",
+   "doi": "10.1145/2896941.2896949"
+  }
+ },
+ "test case prioritization using extended digraphs": {
+  "type": "article",
+  "fields": {
+   "author": "Emam, Seyedeh Sepideh and Miller, James",
+   "title": "Test Case Prioritization Using Extended Digraphs",
+   "year": "2015",
+   "journal": "ACM Transactions on Software Engineering and Methodology",
+   "volume": "25",
+   "number": "1",
+   "pages": "1--41",
+   "doi": "10.1145/2789209"
+  }
+ },
+ "a unified test case prioritization approach": {
+  "type": "article",
+  "fields": {
+   "author": "Hao, Dan and Zhang, Lingming and Zhang, Lu and Rothermel, Gregg and Mei, Hong",
+   "title": "A Unified Test Case Prioritization Approach",
+   "year": "2014",
+   "journal": "ACM Transactions on Software Engineering and Methodology",
+   "volume": "24",
+   "number": "2",
+   "pages": "1--31",
+   "doi": "10.1145/2685614"
+  }
+ },
+ "techniques for improving regression testing in continuous integration development environments": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Elbaum, Sebastian and Rothermel, Gregg and Penix, John",
+   "title": "Techniques for improving regression testing in continuous integration development environments",
+   "year": "2014",
+   "booktitle": "Proceedings of the 22nd ACM SIGSOFT International Symposium on Foundations of Software Engineering",
+   "publisher": "ACM",
+   "pages": "235--245",
+   "doi": "10.1145/2635868.2635910"
+  }
+ },
+ "regression testing of web service a systematic mapping study": {
+  "type": "article",
+  "fields": {
+   "author": "Qiu, Dong and Li, Bixin and Ji, Shunhui and Leung, Hareton",
+   "title": "Regression Testing of Web Service: A Systematic Mapping Study",
+   "year": "2014",
+   "journal": "ACM Computing Surveys",
+   "volume": "47",
+   "number": "2",
+   "pages": "1--46",
+   "doi": "10.1145/2631685"
+  }
+ },
+ "simrt an automated framework to support regression testing for data races": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Yu, Tingting and Srisa-an, Witawas and Rothermel, Gregg",
+   "title": "SimRT: an automated framework to support regression testing for data races",
+   "year": "2014",
+   "booktitle": "Proceedings of the 36th International Conference on Software Engineering",
+   "publisher": "ACM",
+   "pages": "48--59",
+   "doi": "10.1145/2568225.2568294"
+  }
+ },
+ "selecting manual regression test cases automatically using trace link recovery and change coverage": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Eder, Sebastian and Hauptmann, Benedikt and Junker, Maximilian and Vaas, Rudolf and Prommer, Karl-Heinz",
+   "title": "Selecting manual regression test cases automatically using trace link recovery and change coverage",
+   "year": "2014",
+   "booktitle": "Proceedings of the 9th International Workshop on Automation of Software Test",
+   "publisher": "ACM",
+   "pages": "29--35",
+   "doi": "10.1145/2593501.2593506"
+  }
+ },
+ "a refactoring based approach for test case selection and prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Alves, Everton L. G. and Machado, Patricia D. L. and Massoni, Tiago and Santos, Samuel T. C.",
+   "title": "A refactoring-based approach for test case selection and prioritization",
+   "year": "2013",
+   "booktitle": "2013 8th International Workshop on Automation of Software Test (AST)",
+   "publisher": "IEEE",
+   "pages": "93--99",
+   "doi": "10.1109/iwast.2013.6595798"
+  }
+ },
+ "improving requirements coverage in test case prioritization for regression testing": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Butool, Rimsha and Nadeem, Aamer and Sindhu, Muddassar and Zaman, Oamar uz",
+   "title": "Improving Requirements Coverage in Test Case Prioritization for Regression Testing",
+   "year": "2019",
+   "booktitle": "2019 22nd International Multitopic Conference (INMIC)",
+   "publisher": "IEEE",
+   "pages": "1--6",
+   "doi": "10.1109/inmic48123.2019.9022761"
+  }
+ },
+ "false test case selection improvement of regression testing approach": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Srisura, Benjawan and Lawanna, Adtha",
+   "title": "False test case selection: Improvement of regression testing approach",
+   "year": "2016",
+   "booktitle": "2016 13th International Conference on Electrical Engineering/Electronics, Computer, Telecommunications and Information Technology (ECTI-CON)",
+   "publisher": "IEEE",
+   "pages": "1--6",
+   "doi": "10.1109/ecticon.2016.7561371"
+  }
+ },
+ "test case prioritization using multi objective particle swarm optimizer": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Tyagi, Manika and Malhotra, Sona",
+   "title": "Test case prioritization using multi objective particle swarm optimizer",
+   "year": "2014",
+   "booktitle": "2014 International Conference on Signal Propagation and Computer Technology (ICSPCT 2014)",
+   "publisher": "IEEE",
+   "pages": "390--395",
+   "doi": "10.1109/icspct.2014.6884931"
+  }
+ },
+ "tesrac a framework for test suite reduction assessment at scale": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Becho, Joao and Cerveira, Frederico and Leitao, Joao and Oliveira, Rui Andre",
+   "title": "TESRAC: A Framework for Test Suite Reduction Assessment at Scale",
+   "year": "2022",
+   "booktitle": "2022 IEEE Conference on Software Testing, Verification and Validation (ICST)",
+   "publisher": "IEEE",
+   "pages": "174--184",
+   "doi": "10.1109/icst53961.2022.00028"
+  }
+ },
+ "nature inspired approaches for test case selection in regression testing a review": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Chaudhary, Sonam and Choudhary, Ankur and Seth, Jyotsna",
+   "title": "Nature Inspired Approaches for Test Case Selection in Regression Testing: A Review",
+   "year": "2023",
+   "booktitle": "2023 13th International Conference on Cloud Computing, Data Science \\& Engineering (Confluence)",
+   "publisher": "IEEE",
+   "pages": "644--649",
+   "doi": "10.1109/confluence56041.2023.10048797"
+  }
+ },
+ "test case prioritization for gui regression testing based on centrality measures": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Ren, Yijie and Yin, Bei-Bei and Wang, Bin",
+   "title": "Test Case Prioritization for GUI Regression Testing Based on Centrality Measures",
+   "year": "2018",
+   "booktitle": "2018 IEEE 42nd Annual Computer Software and Applications Conference (COMPSAC)",
+   "publisher": "IEEE",
+   "pages": "454--459",
+   "doi": "10.1109/compsac.2018.10275"
+  }
+ },
+ "towards tool support for test case selection in manual regression testing": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Buchgeher, Georg and Ernstbrunner, Christian and Ramler, Rudolf and Lusser, Michael",
+   "title": "Towards Tool-Support for Test Case Selection in Manual Regression Testing",
+   "year": "2013",
+   "booktitle": "2013 IEEE Sixth International Conference on Software Testing, Verification and Validation Workshops",
+   "publisher": "IEEE",
+   "pages": "74--79",
+   "doi": "10.1109/icstw.2013.16"
+  }
+ },
+ "a systematic literature review on test case prioritization and regression test selection": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Xiao, Zhengxinchao and Xiao, Lei",
+   "title": "A Systematic Literature Review on Test Case Prioritization and Regression Test Selection",
+   "year": "2023",
+   "booktitle": "2023 IEEE/ACIS 21st International Conference on Software Engineering Research, Management and Applications (SERA)",
+   "publisher": "IEEE",
+   "pages": "235--242",
+   "doi": "10.1109/sera57763.2023.10197719"
+  }
+ },
+ "sarla a 3 tier architectural framework based on the aco for the probablistic analysis of the regression test case selection and their prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Vats, Prashant and Gossain, Anjana and Mandot, Manju",
+   "title": "SARLA - A 3-Tier Architectural Framework Based on the ACO for the Probablistic Analysis of the Regression Test Case Selection and their Prioritization",
+   "year": "2020",
+   "booktitle": "2020 8th International Conference on Reliability, Infocom Technologies and Optimization (Trends and Future Directions) (ICRITO)",
+   "publisher": "IEEE",
+   "pages": "681--687",
+   "doi": "10.1109/icrito48877.2020.9198020"
+  }
+ },
+ "test case selection in continuous regression testing using machine learning an industrial case study": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Ahmad, Azeem and Rentas, Dimistris and Hasselqvist, Daniel and Sandberg, Pontus and Sandahl, Kristian and Vulgarakis, Aneta",
+   "title": "Test Case Selection in Continuous Regression Testing Using Machine Learning: An Industrial Case Study",
+   "year": "2024",
+   "booktitle": "2024 IEEE 48th Annual Computers, Software, and Applications Conference (COMPSAC)",
+   "publisher": "IEEE",
+   "pages": "33--38",
+   "doi": "10.1109/compsac61105.2024.00015"
+  }
+ },
+ "a fault based approach to test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Farooq, Faiza and Nadeem, Aamer",
+   "title": "A Fault Based Approach to Test Case Prioritization",
+   "year": "2017",
+   "booktitle": "2017 International Conference on Frontiers of Information Technology (FIT)",
+   "publisher": "IEEE",
+   "pages": "52--57",
+   "doi": "10.1109/fit.2017.00017"
+  }
+ },
+ "test case prioritization and reduction using hybrid quantum behaved particle swarm optimization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Bajaj, Anu and Abraham, Ajith",
+   "title": "Test case prioritization and reduction using hybrid quantum-behaved particle swarm optimization",
+   "year": "2022",
+   "booktitle": "2022 IEEE Congress on Evolutionary Computation (CEC)",
+   "publisher": "IEEE",
+   "pages": "1--8",
+   "doi": "10.1109/cec55065.2022.9870238"
+  }
+ },
+ "total coverage based regression test case prioritization using genetic algorithm": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Konsaard, Patipat and Ramingwong, Lachana",
+   "title": "Total coverage based regression test case prioritization using genetic algorithm",
+   "year": "2015",
+   "booktitle": "2015 12th International Conference on Electrical Engineering/Electronics, Computer, Telecommunications and Information Technology (ECTI-CON)",
+   "publisher": "IEEE",
+   "pages": "1--6",
+   "doi": "10.1109/ecticon.2015.7207103"
+  }
+ },
+ "test case prioritization based on requirement correlations": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Ma, Tingting and Zeng, Hongwei and Wang, Xiaolin",
+   "title": "Test case prioritization based on requirement correlations",
+   "year": "2016",
+   "booktitle": "2016 17th IEEE/ACIS International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD)",
+   "publisher": "IEEE",
+   "pages": "419--424",
+   "doi": "10.1109/snpd.2016.7515934"
+  }
+ },
+ "dynamic test case prioritization based on multi objective": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Wang, Xiaolin and Zeng, Hongwei",
+   "title": "Dynamic test case prioritization based on multi-objective",
+   "year": "2014",
+   "booktitle": "15th IEEE/ACIS International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD)",
+   "publisher": "IEEE",
+   "pages": "1--6",
+   "doi": "10.1109/snpd.2014.6888744"
+  }
+ },
+ "scalable and accurate test case prioritization in continuous integration contexts": {
+  "type": "article",
+  "fields": {
+   "author": "Yaraghi, Ahmadreza Saboor and Bagherzadeh, Mojtaba and Kahani, Nafiseh and Briand, Lionel C.",
+   "title": "Scalable and Accurate Test Case Prioritization in Continuous Integration Contexts",
+   "year": "2022",
+   "journal": "IEEE Transactions on Software Engineering",
+   "volume": "49",
+   "number": "4",
+   "pages": "1615--1639",
+   "doi": "10.1109/tse.2022.3184842"
+  }
+ },
+ "a hierarchical test case prioritization technique for object oriented software": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Vedpal and Chauhan, Naresh and Kumar, Harish",
+   "title": "A hierarchical test case prioritization technique for object oriented software",
+   "year": "2014",
+   "booktitle": "2014 International Conference on Contemporary Computing and Informatics (IC3I)",
+   "publisher": "IEEE",
+   "pages": "249--254",
+   "doi": "10.1109/ic3i.2014.7019794"
+  }
+ },
+ "implementing test case selection and reduction techniques using meta heuristics": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Nagar, Reetika and Kumar, Arvind and Kumar, Sachin and Baghel, Anurag Singh",
+   "title": "Implementing test case selection and reduction techniques using meta-heuristics",
+   "year": "2014",
+   "booktitle": "2014 5th International Conference - Confluence The Next Generation Information Technology Summit (Confluence)",
+   "publisher": "IEEE",
+   "pages": "837--842",
+   "doi": "10.1109/confluence.2014.6949377"
+  }
+ },
+ "improving multi objective test case selection by injecting diversity in genetic algorithms": {
+  "type": "article",
+  "fields": {
+   "author": "Panichella, Annibale and Oliveto, Rocco and Penta, Massimiliano Di and De Lucia, Andrea",
+   "title": "Improving multi-objective test case selection by injecting diversity in genetic algorithms",
+   "year": "2014",
+   "journal": "IEEE Transactions on Software Engineering",
+   "volume": "41",
+   "number": "4",
+   "pages": "358--383",
+   "doi": "10.1109/tse.2014.2364175"
+  }
+ },
+ "test case selection for all uses criterion based regression testing of composite service": {
+  "type": "article",
+  "fields": {
+   "author": "Ji, Shunhui and Li, Bixin and Zhang, Pengcheng",
+   "title": "Test case selection for all-uses criterion-based regression testing of composite service",
+   "year": "2019",
+   "journal": "IEEE Access",
+   "volume": "7",
+   "pages": "174438--174464",
+   "doi": "10.1109/access.2019.2957220"
+  }
+ },
+ "a detection based multi objective test case selection algorithm to improve time and efficiency in regression testing": {
+  "type": "article",
+  "fields": {
+   "author": "Ghani, Israr and Wan Kadir, Wan Mohd Nasir and Arbain, Adila Firdaus and Ghani, Imran",
+   "title": "A Detection-Based Multi-Objective Test Case Selection Algorithm to Improve Time and Efficiency in Regression Testing",
+   "year": "2024",
+   "journal": "IEEE Access",
+   "volume": "12",
+   "pages": "114974--114994",
+   "doi": "10.1109/access.2024.3435678"
+  }
+ },
+ "a code coverage based test suite reduction and prioritization framework": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Rehman Khan, Saif Ur and Lee, Sai Peck and Parizi, Reza Meimandi and Elahi, Manzoor",
+   "title": "A code coverage-based test suite reduction and prioritization framework",
+   "year": "2014",
+   "booktitle": "2014 4th World Congress on Information and Communication Technologies (WICT 2014)",
+   "publisher": "IEEE",
+   "pages": "229--234",
+   "doi": "10.1109/wict.2014.7076910"
+  }
+ },
+ "an empirical study of greedy test suite minimization techniques using mutation coverage": {
+  "type": "article",
+  "fields": {
+   "author": "Jehan, Seema and Wotawa, Franz",
+   "title": "An Empirical Study of Greedy Test Suite Minimization Techniques Using Mutation Coverage",
+   "year": "2023",
+   "journal": "IEEE Access",
+   "volume": "11",
+   "pages": "65427--65442",
+   "doi": "10.1109/access.2023.3289073"
+  }
+ },
+ "a tag based recommender system for regression test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Azizi, Maral",
+   "title": "A Tag-based Recommender System for Regression Test Case Prioritization",
+   "year": "2021",
+   "booktitle": "2021 IEEE International Conference on Software Testing, Verification and Validation Workshops (ICSTW)",
+   "publisher": "IEEE",
+   "pages": "146--157",
+   "doi": "10.1109/icstw52544.2021.00035"
+  }
+ },
+ "ddf diversity dragonfly algorithm for cost aware test suite minimization approach for software testing": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Sugave, Shounak Rushikesh and Patil, Suhas Haribhau and Reddy, B. Eswara",
+   "title": "DDF: Diversity Dragonfly Algorithm for cost-aware test suite minimization approach for software testing",
+   "year": "2017",
+   "booktitle": "2017 International Conference on Intelligent Computing and Control Systems (ICICCS)",
+   "publisher": "IEEE",
+   "pages": "701--707",
+   "doi": "10.1109/iccons.2017.8250554"
+  }
+ },
+ "test case selection for data flow based regression testing of bpel composite services": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Ji, Shunhui and Li, Bixin and Zhang, Pengcheng",
+   "title": "Test Case Selection for Data Flow Based Regression Testing of BPEL Composite Services",
+   "year": "2016",
+   "booktitle": "2016 IEEE International Conference on Services Computing (SCC)",
+   "publisher": "IEEE",
+   "pages": "547--554",
+   "doi": "10.1109/scc.2016.77"
+  }
+ },
+ "test case prioritization based on historical failure patterns using abc and ga": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Padmnav, Pushkar and Pahwa, Gaurav and Singh, Dinesh and Bansal, Saurabh",
+   "title": "Test Case Prioritization based on Historical Failure Patterns using ABC and GA",
+   "year": "2019",
+   "booktitle": "2019 9th International Conference on Cloud Computing, Data Science \\& Engineering (Confluence)",
+   "publisher": "IEEE",
+   "pages": "293--298",
+   "doi": "10.1109/confluence.2019.8776936"
+  }
+ },
+ "a systematic literature review of test case prioritization using genetic algorithms": {
+  "type": "article",
+  "fields": {
+   "author": "Bajaj, Anu and Sangwan, Om Prakash",
+   "title": "A Systematic Literature Review of Test Case Prioritization Using Genetic Algorithms",
+   "year": "2019",
+   "journal": "IEEE Access",
+   "volume": "7",
+   "pages": "126355--126375",
+   "doi": "10.1109/access.2019.2938260"
+  }
+ },
+ "modification impact analysis based test case prioritization for regression testing of service oriented workflow applications": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Wang, Hongda and Xing, Jianchun and Yang, Qiliang and Han, Deshuai and Zhang, Xuewei",
+   "title": "Modification Impact Analysis Based Test Case Prioritization for Regression Testing of Service-Oriented Workflow Applications",
+   "year": "2015",
+   "booktitle": "2015 IEEE 39th Annual Computer Software and Applications Conference",
+   "publisher": "IEEE",
+   "pages": "288--297",
+   "doi": "10.1109/compsac.2015.11"
+  }
+ },
+ "requirement dependencies based formal approach for test case prioritization in regression testing": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Vescan, Andreea and Serban, Camelia and Chisalita-Cretu, Camelia and Diosan, Laura",
+   "title": "Requirement dependencies-based formal approach for test case prioritization in regression testing",
+   "year": "2017",
+   "booktitle": "2017 13th IEEE International Conference on Intelligent Computer Communication and Processing (ICCP)",
+   "publisher": "IEEE",
+   "pages": "181--188",
+   "doi": "10.1109/iccp.2017.8117002"
+  }
+ },
+ "a multi goal particle swarm optimizer for test case prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Nazir, Muhammad and Mehmood, Arif and Aslam, Waqar and Park, Yongwan and Choi, Gyu Sang and Ashraf, Imran",
+   "title": "A multi-goal particle swarm optimizer for test case prioritization",
+   "year": "2023",
+   "journal": "IEEE Access",
+   "volume": "11",
+   "pages": "90683--90697",
+   "doi": "10.1109/access.2023.3305973"
+  }
+ },
+ "qrtest automatic query reformulation for information retrieval based regression test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Azizi, Maral",
+   "title": "QRTest: Automatic Query Reformulation for Information Retrieval Based Regression Test Case Prioritization",
+   "year": "2021",
+   "booktitle": "2021 IEEE International Conference on Software Testing, Verification and Validation Workshops (ICSTW)",
+   "publisher": "IEEE",
+   "pages": "254--262",
+   "doi": "10.1109/icstw52544.2021.00050"
+  }
+ },
+ "test suite reduction via evolutionary clustering": {
+  "type": "article",
+  "fields": {
+   "author": "Xia, Chunyan and Zhang, Yan and Hui, Zhanwei",
+   "title": "Test Suite Reduction via Evolutionary Clustering",
+   "year": "2021",
+   "journal": "IEEE Access",
+   "volume": "9",
+   "pages": "28111--28121",
+   "doi": "10.1109/access.2021.3058301"
+  }
+ },
+ "test suite minimization with mutation testing based many objective evolutionary optimization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Wei, Zheng and Xiaoxue, Wu and Xibing, Yang and Shichao, Cao and Wenxin, Liu and Jun, Lin",
+   "title": "Test Suite Minimization with Mutation Testing-Based Many-Objective Evolutionary Optimization",
+   "year": "2017",
+   "booktitle": "2017 International Conference on Software Analysis, Testing and Evolution (SATE)",
+   "publisher": "IEEE",
+   "pages": "30--36",
+   "doi": "10.1109/sate.2017.12"
+  }
+ },
+ "a regression test case prioritization algorithm based on program changes and method invocation relationship": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Fu, Wenhao and Yu, Huiqun and Fan, Guisheng and Ji, Xiang and Pei, Xin",
+   "title": "A Regression Test Case Prioritization Algorithm Based on Program Changes and Method Invocation Relationship",
+   "year": "2017",
+   "booktitle": "2017 24th Asia-Pacific Software Engineering Conference (APSEC)",
+   "publisher": "IEEE",
+   "pages": "169--178",
+   "doi": "10.1109/apsec.2017.23"
+  }
+ },
+ "combining code and requirements coverage with execution cost for test suite reduction": {
+  "type": "article",
+  "fields": {
+   "author": "Marchetto, Alessandro and Scanniello, Giuseppe and Susi, Angelo",
+   "title": "Combining Code and Requirements Coverage with Execution Cost for Test Suite Reduction",
+   "year": "2019",
+   "journal": "IEEE Transactions on Software Engineering",
+   "volume": "45",
+   "number": "4",
+   "pages": "363--390",
+   "doi": "10.1109/tse.2017.2777831"
+  }
+ },
+ "a systematic review on test suite reduction approaches experiment s quality evaluation and guidelines": {
+  "type": "article",
+  "fields": {
+   "author": "Rehman Khan, Saif Ur and Lee, Sai Peck and Javaid, Nadeem and Abdul, Wadood",
+   "title": "A Systematic Review on Test Suite Reduction: Approaches, Experiment’s Quality Evaluation, and Guidelines",
+   "year": "2018",
+   "journal": "IEEE Access",
+   "volume": "6",
+   "pages": "11816--11841",
+   "doi": "10.1109/access.2018.2809600"
+  }
+ },
+ "a framework for continuous regression and integration testing in iot systems based on deep learning and search based techniques": {
+  "type": "article",
+  "fields": {
+   "author": "Medhat, Noha and Moussa, Sherin M. and Badr, Nagwa Lotfy and Tolba, Mohamed F.",
+   "title": "A Framework for Continuous Regression and Integration Testing in IoT Systems Based on Deep Learning and Search-Based Techniques",
+   "year": "2020",
+   "journal": "IEEE Access",
+   "volume": "8",
+   "pages": "215716--215726",
+   "doi": "10.1109/access.2020.3039931"
+  }
+ },
+ "abstract test case prioritization using repeated small strength level combination coverage": {
+  "type": "article",
+  "fields": {
+   "author": "Huang, Rubing and Sun, Weifeng and Chen, Tsong Yueh and Towey, Dave and Chen, Jinfu and Zong, Weiwen and Zhou, Yunan",
+   "title": "Abstract Test Case Prioritization Using Repeated Small-Strength Level-Combination Coverage",
+   "year": "2020",
+   "journal": "IEEE Transactions on Reliability",
+   "volume": "69",
+   "number": "1",
+   "pages": "349--372",
+   "doi": "10.1109/tr.2019.2908068"
+  }
+ },
+ "a clustering bayesian network based approach for test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Zhao, Xiaobin and Wang, Zan and Fan, Xiangyu and Wang, Zhenhua",
+   "title": "A Clustering-Bayesian Network Based Approach for Test Case Prioritization",
+   "year": "2015",
+   "booktitle": "2015 IEEE 39th Annual Computer Software and Applications Conference",
+   "publisher": "IEEE",
+   "pages": "542--547",
+   "doi": "10.1109/compsac.2015.154"
+  }
+ },
+ "tcp net test case prioritization using end to end deep neural networks": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Abdelkarim, Mohamed and ElAdawi, Reem",
+   "title": "TCP-Net: Test Case Prioritization using End-to-End Deep Neural Networks",
+   "year": "2022",
+   "booktitle": "2022 IEEE International Conference on Software Testing, Verification and Validation Workshops (ICSTW)",
+   "publisher": "IEEE",
+   "pages": "122--129",
+   "doi": "10.1109/icstw55395.2022.00034"
+  }
+ },
+ "a learn to rank method for model based regression test case prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Huang, Yechao and Shu, Ting and Ding, Zuohua",
+   "title": "A Learn-to-Rank Method for Model-Based Regression Test Case Prioritization",
+   "year": "2021",
+   "journal": "IEEE Access",
+   "volume": "9",
+   "pages": "16365--16382",
+   "doi": "10.1109/access.2021.3053163"
+  }
+ },
+ "test case prioritization an approach based on modified ant colony optimization m aco": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Solanki, Kamna and Singh, Yudhvir and Dalal, Sandeep",
+   "title": "Test case prioritization: An approach based on modified ant colony optimization (m-ACO)",
+   "year": "2015",
+   "booktitle": "2015 International Conference on Computer, Communication and Control (IC4)",
+   "publisher": "IEEE",
+   "pages": "1--6",
+   "doi": "10.1109/ic4.2015.7375627"
+  }
+ },
+ "an empirical comparison of similarity measures for abstract test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Huang, Rubing and Zhou, Yunan and Zong, Weiwen and Towey, Dave and Chen, Jinfu",
+   "title": "An Empirical Comparison of Similarity Measures for Abstract Test Case Prioritization",
+   "year": "2017",
+   "booktitle": "2017 IEEE 41st Annual Computer Software and Applications Conference (COMPSAC)",
+   "publisher": "IEEE",
+   "pages": "3--12",
+   "doi": "10.1109/compsac.2017.271"
+  }
+ },
+ "on test case prioritization using ant colony optimization algorithm": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Zhang, Weixiang and Qi, Yuhua and Zhang, Xuebo and Wei, Bo and Zhang, Min and Dou, Zhaohui",
+   "title": "On Test Case Prioritization Using Ant Colony Optimization Algorithm",
+   "year": "2019",
+   "booktitle": "2019 IEEE 21st International Conference on High Performance Computing and Communications; IEEE 17th International Conference on Smart City; IEEE 5th International Conference on Data Science and Systems (HPCC/SmartCity/DSS)",
+   "publisher": "IEEE",
+   "pages": "2767--2773",
+   "doi": "10.1109/hpcc/smartcity/dss.2019.00388"
+  }
+ },
+ "test case selection and prioritization using cuckoos search algorithm": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Nagar, Reetika and Kumar, Arvind and Singh, Gaurav Pratap and Kumar, Sachin",
+   "title": "Test case selection and prioritization using cuckoos search algorithm",
+   "year": "2015",
+   "booktitle": "2015 International Conference on Futuristic Trends on Computational Analysis and Knowledge Management (ABLAZE)",
+   "publisher": "IEEE",
+   "pages": "283--288",
+   "doi": "10.1109/ablaze.2015.7155012"
+  }
+ },
+ "test case prioritization using requirements based clustering": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Arafeen, Md. Junaid and Do, Hyunsook",
+   "title": "Test case prioritization using requirements-based clustering",
+   "year": "2013",
+   "booktitle": "2013 IEEE Sixth International Conference on Software Testing, Verification and Validation",
+   "publisher": "IEEE",
+   "pages": "312--321",
+   "doi": "10.1109/icst.2013.12"
+  }
+ },
+ "a systematic requirements and risks based test case prioritization using a fuzzy expert system": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Hettiarachchi, Charitha and Do, Hyunsook",
+   "title": "A Systematic Requirements and Risks-Based Test Case Prioritization Using a Fuzzy Expert System",
+   "year": "2019",
+   "booktitle": "2019 IEEE 19th International Conference on Software Quality, Reliability and Security (QRS)",
+   "publisher": "IEEE",
+   "pages": "374--385",
+   "doi": "10.1109/qrs.2019.00054"
+  }
+ },
+ "system level test case prioritization using machine learning": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Lachmann, Remo and Schulze, Sandro and Nieke, Manuel and Seidl, Christoph and Schaefer, Ina",
+   "title": "System-Level Test Case Prioritization Using Machine Learning",
+   "year": "2016",
+   "booktitle": "2016 15th IEEE International Conference on Machine Learning and Applications (ICMLA)",
+   "publisher": "IEEE",
+   "pages": "361--368",
+   "doi": "10.1109/icmla.2016.0065"
+  }
+ },
+ "application of the law of minimum and dissimilarity analysis to regression test case prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Ufuktepe, Ekincan and Tuglular, Tugkan",
+   "title": "Application of the law of minimum and dissimilarity analysis to Regression Test Case Prioritization",
+   "year": "2023",
+   "journal": "IEEE Access",
+   "volume": "11",
+   "pages": "57137--57157",
+   "doi": "10.1109/access.2023.3283212"
+  }
+ },
+ "pora proportion oriented randomized algorithm for test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Jiang, Bo and Chan, W.K. and Tse, T.H.",
+   "title": "PORA: Proportion-Oriented Randomized Algorithm for Test Case Prioritization",
+   "year": "2015",
+   "booktitle": "2015 IEEE International Conference on Software Quality, Reliability and Security",
+   "publisher": "IEEE",
+   "pages": "131--140",
+   "doi": "10.1109/qrs.2015.28"
+  }
+ },
+ "how do static and dynamic test case prioritization techniques perform on modern software systems an extensive study on github projects": {
+  "type": "article",
+  "fields": {
+   "author": "Luo, Qi and Moran, Kevin and Zhang, Lingming and Poshyvanyk, Denys",
+   "title": "How Do Static and Dynamic Test Case Prioritization Techniques Perform on Modern Software Systems? An Extensive Study on GitHub Projects",
+   "year": "2019",
+   "journal": "IEEE Transactions on Software Engineering",
+   "volume": "45",
+   "number": "11",
+   "pages": "1054--1080",
+   "doi": "10.1109/tse.2018.2822270"
+  }
+ },
+ "ant colony system with sorting based local search for coverage based test case prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Lu, Chengyu and Zhong, Jinghui and Xue, Yinxing and Feng, Liang and Zhang, Jun",
+   "title": "Ant colony system with sorting-based local search for coverage-based test case prioritization",
+   "year": "2019",
+   "journal": "IEEE Transactions on Reliability",
+   "volume": "69",
+   "number": "3",
+   "pages": "1004--1020",
+   "doi": "10.1109/tr.2019.2930358"
+  }
+ },
+ "a biased random key genetic algorithm for regression test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Carballo, Pablo and Perera, Pablo and Rama, Santiago and Pedemonte, Martin",
+   "title": "A Biased Random-Key Genetic Algorithm for Regression Test Case Prioritization",
+   "year": "2018",
+   "booktitle": "2018 IEEE Latin American Conference on Computational Intelligence (LA-CCI)",
+   "publisher": "IEEE",
+   "pages": "1--6",
+   "doi": "10.1109/la-cci.2018.8625203"
+  }
+ },
+ "qc flp a quantum inspired fault localization driven test case prioritization framework for early fault detection": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Rahaman, Sk Firoj and Arun, Biri",
+   "title": "QC-FLP: A Quantum-Inspired Fault Localization Driven Test Case Prioritization Framework for Early Fault Detection",
+   "year": "2026",
+   "booktitle": "2026 IEEE International Conference for Convergence in Computing Technology (I3CTCON)",
+   "publisher": "IEEE",
+   "pages": "1--7",
+   "doi": "10.1109/i3ctcon68242.2026.11507453"
+  }
+ },
+ "a test case prioritization genetic algorithm guided by the hypervolume indicator": {
+  "type": "article",
+  "fields": {
+   "author": "Di Nucci, Dario and Panichella, Annibale and Zaidman, Andy and De Lucia, Andrea",
+   "title": "A Test Case Prioritization Genetic Algorithm Guided by the Hypervolume Indicator",
+   "year": "2018",
+   "journal": "IEEE Transactions on Software Engineering",
+   "volume": "46",
+   "number": "6",
+   "pages": "674--696",
+   "doi": "10.1109/tse.2018.2868082"
+  }
+ },
+ "a subsumption hierarchy of test case prioritization for composite services": {
+  "type": "article",
+  "fields": {
+   "author": "Mei, Lijun and Cai, Yan and Jia, Changjiang and Jiang, Bo and Chan, W.K. and Zhang, Zhenyu and Tse, T.H.",
+   "title": "A Subsumption Hierarchy of Test Case Prioritization for Composite Services",
+   "year": "2015",
+   "journal": "IEEE Transactions on Services Computing",
+   "volume": "8",
+   "number": "5",
+   "pages": "658--673",
+   "doi": "10.1109/tsc.2014.2331683"
+  }
+ },
+ "feature based fault localization in evolving software leveraging regression testing insights": {
+  "type": "article",
+  "fields": {
+   "author": "Aghazade-Par, Faeze and Vahidi-Asl, Mojtaba",
+   "title": "Feature-Based Fault Localization in Evolving Software: Leveraging Regression Testing Insights",
+   "year": "2025",
+   "journal": "IEEE Access",
+   "volume": "13",
+   "pages": "147369--147382",
+   "doi": "10.1109/access.2025.3599554"
+  }
+ },
+ "a test case prioritization based on genetic algorithm with ant colony and reinforcement learning improvement": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Yang, Yu and Wang, Lu and Cha, Na and Li, Hua",
+   "title": "A Test Case Prioritization Based on Genetic Algorithm With Ant Colony and Reinforcement Learning Improvement",
+   "year": "2023",
+   "booktitle": "2023 IEEE 47th Annual Computers, Software, and Applications Conference (COMPSAC)",
+   "publisher": "IEEE",
+   "pages": "1588--1593",
+   "doi": "10.1109/compsac57700.2023.00245"
+  }
+ },
+ "test case prioritization using adaptive random sequence with category partition based distance": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Zhang, Xiaofang and Xie, Xiaoyuan and Chen, Tsong Yueh",
+   "title": "Test Case Prioritization Using Adaptive Random Sequence with Category-Partition-Based Distance",
+   "year": "2016",
+   "booktitle": "2016 IEEE International Conference on Software Quality, Reliability and Security (QRS)",
+   "publisher": "IEEE",
+   "pages": "374--385",
+   "doi": "10.1109/qrs.2016.49"
+  }
+ },
+ "regression testing of database applications under an incremental software development setting": {
+  "type": "article",
+  "fields": {
+   "author": "Rosero, Raul H. and Gomez, Omar S. and Rodriguez, Glen",
+   "title": "Regression Testing of Database Applications Under an Incremental Software Development Setting",
+   "year": "2017",
+   "journal": "IEEE Access",
+   "volume": "5",
+   "pages": "18419--18428",
+   "doi": "10.1109/access.2017.2749502"
+  }
+ },
+ "a similarity based approach for test case prioritization using historical failure data": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Noor, Tanzeem Bin and Hemmati, Hadi",
+   "title": "A similarity-based approach for test case prioritization using historical failure data",
+   "year": "2015",
+   "booktitle": "2015 IEEE 26th International Symposium on Software Reliability Engineering (ISSRE)",
+   "publisher": "IEEE",
+   "pages": "58--68",
+   "doi": "10.1109/issre.2015.7381799"
+  }
+ },
+ "a multi armed bandit approach for test case prioritization in continuous integration environments": {
+  "type": "article",
+  "fields": {
+   "author": "Lima, Jackson A. Prado and Vergilio, Silvia Regina",
+   "title": "A Multi-Armed Bandit Approach for Test Case Prioritization in Continuous Integration Environments",
+   "year": "2022",
+   "journal": "IEEE Transactions on Software Engineering",
+   "volume": "48",
+   "number": "2",
+   "pages": "453--465",
+   "doi": "10.1109/tse.2020.2992428"
+  }
+ },
+ "investigating execution trace embedding for test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Jabbar, Emad and Hemmati, Hadi and Feldt, Robert",
+   "title": "Investigating Execution Trace Embedding for Test Case Prioritization",
+   "year": "2023",
+   "booktitle": "2023 IEEE 23rd International Conference on Software Quality, Reliability, and Security (QRS)",
+   "publisher": "IEEE",
+   "pages": "279--290",
+   "doi": "10.1109/qrs60937.2023.00036"
+  }
+ },
+ "optimizing test case prioritization with meta deep reinforcement learning in continuous integration": {
+  "type": "article",
+  "fields": {
+   "author": "Alrakban, Nahlah A. and Alrashoud, Mubarak and Abdullah-Al-Wadud, M.",
+   "title": "Optimizing Test Case Prioritization With Meta Deep Reinforcement Learning in Continuous Integration",
+   "year": "2025",
+   "journal": "IEEE Access",
+   "volume": "13",
+   "pages": "172435--172455",
+   "doi": "10.1109/access.2025.3617387"
+  }
+ },
+ "a meta heuristic test case prioritization method based on hybrid model": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Su, Wenjun and Li, Zhao and Wang, Zhihui and Yang, Dengxin",
+   "title": "A Meta-heuristic Test Case Prioritization Method Based on Hybrid Model",
+   "year": "2020",
+   "booktitle": "2020 International Conference on Computer Engineering and Application (ICCEA)",
+   "publisher": "IEEE",
+   "pages": "430--435",
+   "doi": "10.1109/iccea50009.2020.00099"
+  }
+ },
+ "leveraging rough sets for enhanced test case prioritization in a continuous integration context": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Găceanu, Radu and Szederjesi-Dragomir, Arnold and Vescan, Andreea",
+   "title": "Leveraging Rough Sets for Enhanced Test Case Prioritization in a Continuous Integration Context",
+   "year": "2024",
+   "booktitle": "2024 IEEE International Conference on Software Analysis, Evolution and Reengineering - Companion (SANER-C)",
+   "publisher": "IEEE",
+   "pages": "175--182",
+   "doi": "10.1109/saner-c62648.2024.00030"
+  }
+ },
+ "a comparative study of bat and cuckoo search algorithm for regression test case selection": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Kaur, Arvinder and Agrawal, Arun Prakash",
+   "title": "A comparative study of Bat and Cuckoo search algorithm for regression test case selection",
+   "year": "2017",
+   "booktitle": "2017 7th International Conference on Cloud Computing, Data Science \\& Engineering - Confluence",
+   "publisher": "IEEE",
+   "pages": "164--170",
+   "doi": "10.1109/confluence.2017.7943143"
+  }
+ },
+ "prioritizing test cases for regression testing of location based services metrics techniques and case study": {
+  "type": "article",
+  "fields": {
+   "author": "Zhai, Ke and Jiang, Bo and Chan, W.K.",
+   "title": "Prioritizing Test Cases for Regression Testing of Location-Based Services: Metrics, Techniques, and Case Study",
+   "year": "2014",
+   "journal": "IEEE Transactions on Services Computing",
+   "volume": "7",
+   "number": "1",
+   "pages": "54--67",
+   "doi": "10.1109/tsc.2012.40"
+  }
+ },
+ "assessing test case prioritization on real faults and mutants": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Luo, Qi and Moran, Kevin and Poshyvanyk, Denys and Di Penta, Massimiliano",
+   "title": "Assessing Test Case Prioritization on Real Faults and Mutants",
+   "year": "2018",
+   "booktitle": "2018 IEEE International Conference on Software Maintenance and Evolution (ICSME)",
+   "publisher": "IEEE",
+   "pages": "240--251",
+   "doi": "10.1109/icsme.2018.00033"
+  }
+ },
+ "neural network based test case prioritization in continuous integration": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Vescan, Andreea and Găceanu, Radu and Szederjesi-Dragomir, Arnold",
+   "title": "Neural Network-Based Test Case Prioritization in Continuous Integration",
+   "year": "2023",
+   "booktitle": "2023 38th IEEE/ACM International Conference on Automated Software Engineering Workshops (ASEW)",
+   "publisher": "IEEE",
+   "pages": "68--77",
+   "doi": "10.1109/asew60602.2023.00014"
+  }
+ },
+ "test case prioritization based on neural networks classification a replication study and hyper parameter optimization using taguchi methods": {
+  "type": "article",
+  "fields": {
+   "author": "Vescan, Andreea and Tiutin, Cristina-Maria",
+   "title": "Test Case Prioritization Based on Neural Networks Classification: A Replication Study and Hyper-Parameter Optimization Using Taguchi Methods",
+   "year": "2025",
+   "journal": "IEEE Access",
+   "volume": "13",
+   "pages": "118082--118095",
+   "doi": "10.1109/access.2025.3586144"
+  }
+ },
+ "understanding test deletion in java applications": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Bhatta, Suraj and Kendemah, Frank and Jha, Ajay Kumar",
+   "title": "Understanding Test Deletion in Java Applications",
+   "year": "2025",
+   "booktitle": "2025 IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR)",
+   "publisher": "IEEE",
+   "pages": "408--420",
+   "doi": "10.1109/msr66628.2025.00071"
+  }
+ },
+ "clustering support for inadequate test suite reduction": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Coviello, Carmen and Romano, Simone and Scanniello, Giuseppe and Marchetto, Alessandro and Antoniol, Giuliano and Corazza, Anna",
+   "title": "Clustering support for inadequate test suite reduction",
+   "year": "2018",
+   "booktitle": "2018 IEEE 25th International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+   "publisher": "IEEE",
+   "pages": "95--105",
+   "doi": "10.1109/saner.2018.8330200"
+  }
+ },
+ "a uniform representation of hybrid criteria for regression testing": {
+  "type": "article",
+  "fields": {
+   "author": "Sampath, Sreedevi and Bryce, Renee and Memon, Atif M.",
+   "title": "A uniform representation of hybrid criteria for regression testing",
+   "year": "2013",
+   "journal": "IEEE Transactions on Software Engineering",
+   "volume": "39",
+   "number": "10",
+   "pages": "1326--1344",
+   "doi": "10.1109/tse.2013.16"
+  }
+ },
+ "reinforcement learning for test case prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Bagherzadeh, Mojtaba and Kahani, Nafiseh and Briand, Lionel",
+   "title": "Reinforcement Learning for Test Case Prioritization",
+   "year": "2021",
+   "journal": "IEEE Transactions on Software Engineering",
+   "volume": "48",
+   "number": "8",
+   "pages": "2836--2856",
+   "doi": "10.1109/tse.2021.3070549"
+  }
+ },
+ "a combined fault diagnosis and test case selection assistant for automotive end of line test systems": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Abele, Sebastian and Weyrich, Michael",
+   "title": "A combined fault diagnosis and test case selection assistant for automotive end-of-line test systems",
+   "year": "2016",
+   "booktitle": "2016 IEEE 14th International Conference on Industrial Informatics (INDIN)",
+   "publisher": "IEEE",
+   "pages": "1072--1077",
+   "doi": "10.1109/indin.2016.7819324"
+  }
+ },
+ "machine learning regression techniques for test case prioritization in continuous integration environment": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Da Roza, Enrique A. and Lima, Jackson A. Prado and Silva, Rogerio C. and Vergilio, Silvia Regina",
+   "title": "Machine Learning Regression Techniques for Test Case Prioritization in Continuous Integration Environment",
+   "year": "2022",
+   "booktitle": "2022 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+   "publisher": "IEEE",
+   "pages": "196--206",
+   "doi": "10.1109/saner53432.2022.00034"
+  }
+ },
+ "chattss improving test suite simplification via large language models": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Yi, Gaolei and Zhao, Yuan and Feng, Runkang and Zhang, Quanjun and Chen, Zhenyu",
+   "title": "Chattss: Improving Test Suite Simplification Via Large Language Models",
+   "year": "2025",
+   "booktitle": "2025 25th International Conference on Software Quality, Reliability and Security (QRS)",
+   "publisher": "IEEE",
+   "pages": "96--107",
+   "doi": "10.1109/qrs65678.2025.00021"
+  }
+ },
+ "focus on new test cases in continuous integration testing based on reinforcement learning": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Chen, Fanliang and Li, Zheng and Shang, Ying and Yang, Yang",
+   "title": "Focus on New Test Cases in Continuous Integration Testing based on Reinforcement Learning",
+   "year": "2022",
+   "booktitle": "2022 IEEE 22nd International Conference on Software Quality, Reliability and Security (QRS)",
+   "publisher": "IEEE",
+   "pages": "830--841",
+   "doi": "10.1109/qrs57517.2022.00088"
+  }
+ },
+ "graphite a greedy graph based technique for regression test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Azizi, Maral and Do, Hyunsook",
+   "title": "Graphite: A Greedy Graph-Based Technique for Regression Test Case Prioritization",
+   "year": "2018",
+   "booktitle": "2018 IEEE International Symposium on Software Reliability Engineering Workshops (ISSREW)",
+   "publisher": "IEEE",
+   "pages": "245--251",
+   "doi": "10.1109/issrew.2018.00014"
+  }
+ },
+ "a multi objective technique to prioritize test cases": {
+  "type": "article",
+  "fields": {
+   "author": "Marchetto, Alessandro and Islam, Md. Mahfuzul and Asghar, Waseem and Susi, Angelo and Scanniello, Giuseppe",
+   "title": "A Multi-Objective Technique to Prioritize Test Cases",
+   "year": "2015",
+   "journal": "IEEE Transactions on Software Engineering",
+   "volume": "42",
+   "number": "10",
+   "pages": "918--940",
+   "doi": "10.1109/tse.2015.2510633"
+  }
+ },
+ "multi perspective regression test prioritization for time constrained environments": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Marijan, Dusica",
+   "title": "Multi-perspective Regression Test Prioritization for Time-Constrained Environments",
+   "year": "2015",
+   "booktitle": "2015 IEEE International Conference on Software Quality, Reliability and Security",
+   "publisher": "IEEE",
+   "pages": "157--162",
+   "doi": "10.1109/qrs.2015.31"
+  }
+ },
+ "is xml based test case prioritization for validating ws bpel evolution effective in both average and adverse scenarios": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Jia, Changjiang and Mei, Lijun and Chan, W.K. and Yu, Y.T. and Tse, T.H.",
+   "title": "Is XML-Based Test Case Prioritization for Validating WS-BPEL Evolution Effective in Both Average and Adverse Scenarios?",
+   "year": "2014",
+   "booktitle": "2014 IEEE International Conference on Web Services",
+   "publisher": "IEEE",
+   "pages": "233--240",
+   "doi": "10.1109/icws.2014.43"
+  }
+ },
+ "sticcer fast and effective database test suite reduction through merging of similar test cases": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Alsharif, Abdullah and Kapfhammer, Gregory M. and McMinn, Phil",
+   "title": "STICCER: Fast and Effective Database Test Suite Reduction Through Merging of Similar Test Cases",
+   "year": "2020",
+   "booktitle": "2020 IEEE 13th International Conference on Software Testing, Validation and Verification (ICST)",
+   "publisher": "IEEE",
+   "pages": "220--230",
+   "doi": "10.1109/icst46399.2020.00031"
+  }
+ },
+ "test case prioritization based on information retrieval concepts": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Kwon, Jung-Hyun and Ko, In-Young and Rothermel, Gregg and Staats, Matt",
+   "title": "Test Case Prioritization Based on Information Retrieval Concepts",
+   "year": "2014",
+   "booktitle": "2014 21st Asia-Pacific Software Engineering Conference",
+   "publisher": "IEEE",
+   "pages": "19--26",
+   "doi": "10.1109/apsec.2014.12"
+  }
+ },
+ "revisiting machine learning based test case prioritization for continuous integration": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Zhao, Yifan and Hao, Dan and Zhang, Lu",
+   "title": "Revisiting Machine Learning based Test Case Prioritization for Continuous Integration",
+   "year": "2023",
+   "booktitle": "2023 IEEE International Conference on Software Maintenance and Evolution (ICSME)",
+   "publisher": "IEEE",
+   "pages": "232--244",
+   "doi": "10.1109/icsme58846.2023.00032"
+  }
+ },
+ "evaluating search based software microbenchmark prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Laaber, Christoph and Yue, Tao and Ali, Shaukat",
+   "title": "Evaluating Search-Based Software Microbenchmark Prioritization",
+   "year": "2024",
+   "journal": "IEEE Transactions on Software Engineering",
+   "volume": "50",
+   "number": "7",
+   "pages": "1687--1703",
+   "doi": "10.1109/tse.2024.3380836"
+  }
+ },
+ "change aware regression test prioritization using genetic algorithms": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Altiero, Francesco and Colella, Giovanni and Corazza, Anna and Di Martino, Sergio and Peron, Adriano and Starace, Luigi L. L.",
+   "title": "Change-Aware Regression Test Prioritization using Genetic Algorithms",
+   "year": "2022",
+   "booktitle": "2022 48th Euromicro Conference on Software Engineering and Advanced Applications (SEAA)",
+   "publisher": "IEEE",
+   "pages": "125--132",
+   "doi": "10.1109/seaa56994.2022.00028"
+  }
+ },
+ "an empirical study of regression testing for android apps in continuous integration environment": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Wang, Dingbang and Zhao, Yu and Xiao, Lu and Yu, Tingting",
+   "title": "An Empirical Study of Regression Testing for Android Apps in Continuous Integration Environment",
+   "year": "2023",
+   "booktitle": "2023 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM)",
+   "publisher": "IEEE",
+   "pages": "1--11",
+   "doi": "10.1109/esem56168.2023.10304799"
+  }
+ },
+ "reinforcement learning based test case prioritization for enhancing the security of software": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Shi, Tingting and Xiao, Lei and Wu, Keshou",
+   "title": "Reinforcement Learning Based Test Case Prioritization for Enhancing the Security of Software",
+   "year": "2020",
+   "booktitle": "2020 IEEE 7th International Conference on Data Science and Advanced Analytics (DSAA)",
+   "publisher": "IEEE",
+   "pages": "663--672",
+   "doi": "10.1109/dsaa49011.2020.00076"
+  }
+ },
+ "a test case prioritization approach based on software component metrics": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Silva, Dennis Savio and Rabelo, Ricardo and Neto, Pedro Santos and Britto, Ricardo and Oliveira, Pedro Almir",
+   "title": "A Test Case Prioritization Approach Based on Software Component Metrics",
+   "year": "2019",
+   "booktitle": "2019 IEEE International Conference on Systems, Man and Cybernetics (SMC)",
+   "publisher": "IEEE",
+   "pages": "2939--2945",
+   "doi": "10.1109/smc.2019.8914670"
+  }
+ },
+ "cost effective regression testing using bloom filters in continuous integration development environments": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Kwon, Jung-Hyun and Ko, In-Young",
+   "title": "Cost-Effective Regression Testing Using Bloom Filters in Continuous Integration Development Environments",
+   "year": "2017",
+   "booktitle": "2017 24th Asia-Pacific Software Engineering Conference (APSEC)",
+   "publisher": "IEEE",
+   "doi": "10.1109/apsec.2017.22"
+  }
+ },
+ "on the effectiveness of feature selection techniques in the context of ml based regression test prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Khan, Md Asif and Azim, Akramul and Liscano, Ramiro and Smith, Kevin and Chang, Yee-Kang and Seferi, Gkerta and Tauseef, Qasim",
+   "title": "On the Effectiveness of Feature Selection Techniques in the Context of ML-Based Regression Test Prioritization",
+   "year": "2024",
+   "journal": "IEEE Access",
+   "volume": "12",
+   "pages": "131556--131575",
+   "doi": "10.1109/access.2024.3459656"
+  }
+ },
+ "effectiveness of prioritization of test cases based on faults": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Nayak, Soumen and Kumar, Chiranjeev and Tripathi, Sachin",
+   "title": "Effectiveness of prioritization of test cases based on Faults",
+   "year": "2016",
+   "booktitle": "2016 3rd International Conference on Recent Advances in Information Technology (RAIT)",
+   "publisher": "IEEE",
+   "pages": "657--662",
+   "doi": "10.1109/rait.2016.7507977"
+  }
+ },
+ "prioritizing junit test cases without coverage information an optimization heuristics based approach": {
+  "type": "article",
+  "fields": {
+   "author": "Mukherjee, R. and Patnaik, K. S.",
+   "title": "Prioritizing JUnit Test Cases Without Coverage Information: An Optimization Heuristics Based Approach",
+   "year": "2019",
+   "journal": "IEEE Access",
+   "volume": "7",
+   "pages": "78092--78107",
+   "doi": "10.1109/access.2019.2922387"
+  }
+ },
+ "preemptive regression testingof workflow based web services": {
+  "type": "article",
+  "fields": {
+   "author": "Mei, Lijun and Chan, W.K. and Tse, T.H. and Jiang, Bo and Zhai, Ke",
+   "title": "Preemptive Regression Testingof Workflow-Based Web Services",
+   "year": "2015",
+   "journal": "IEEE Transactions on Services Computing",
+   "volume": "8",
+   "number": "5",
+   "pages": "740--754",
+   "doi": "10.1109/tsc.2014.2322621"
+  }
+ },
+ "towards pattern based change verification framework for cloud enabled healthcare component based": {
+  "type": "article",
+  "fields": {
+   "author": "Ali, Sadia and Hafeez, Yaser and Jhanjhi, N. Z. and Humayun, Mamoona and Imran, Muhammad and Nayyar, Anand and Singh, Saurabh and Ra, In-Ho",
+   "title": "Towards Pattern-Based Change Verification Framework for Cloud-Enabled Healthcare Component-Based",
+   "year": "2020",
+   "journal": "IEEE Access",
+   "volume": "8",
+   "pages": "148007--148020",
+   "doi": "10.1109/access.2020.3014671"
+  }
+ },
+ "rule based test case reduction technique using decision table": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Gupta, Avinash and Mishra, Namita and Kushwaha, Dharmender Singh",
+   "title": "Rule based test case reduction technique using decision table",
+   "year": "2014",
+   "booktitle": "2014 IEEE International Advance Computing Conference (IACC)",
+   "publisher": "IEEE",
+   "pages": "1398--1405",
+   "doi": "10.1109/iadcc.2014.6779531"
+  }
+ },
+ "advanced crowdsourced test report prioritization based on adaptive strategy": {
+  "type": "article",
+  "fields": {
+   "author": "Zhu, Penghua and Li, Ying and Li, Tongyu and Ren, Huimin and Sun, Xiaolei",
+   "title": "Advanced Crowdsourced Test Report Prioritization Based on Adaptive Strategy",
+   "year": "2022",
+   "journal": "IEEE Access",
+   "volume": "10",
+   "pages": "53522--53532",
+   "doi": "10.1109/access.2022.3176086"
+  }
+ },
+ "an empirical study on the spreading of fault revealing test cases in prioritized suites": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Torres, Wesley N. M. and Alves, Everton L. G. and Machado, Patricia D. L.",
+   "title": "An Empirical Study on the Spreading of Fault Revealing Test Cases in Prioritized Suites",
+   "year": "2019",
+   "booktitle": "2019 IEEE 43rd Annual Computer Software and Applications Conference (COMPSAC)",
+   "publisher": "IEEE",
+   "pages": "129--138",
+   "doi": "10.1109/compsac.2019.00027"
+  }
+ },
+ "employing rule mining and multi objective search for dynamic test case prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Pradhan, Dipesh and Wang, Shuai and Ali, Shaukat and Yue, Tao and Liaaen, Marius",
+   "title": "Employing rule mining and multi-objective search for dynamic test case prioritization",
+   "year": "2019",
+   "journal": "Journal of Systems and Software",
+   "volume": "153",
+   "pages": "86--104",
+   "doi": "10.1016/j.jss.2019.03.064"
+  }
+ },
+ "test case prioritization for object oriented software an adaptive random sequence approach based on clustering": {
+  "type": "article",
+  "fields": {
+   "author": "Chen, Jinfu and Zhu, Lili and Chen, Tsong Yueh and Towey, Dave and Kuo, Fei-Ching and Huang, Rubing and Guo, Yuchi",
+   "title": "Test case prioritization for object-oriented software: An adaptive random sequence approach based on clustering",
+   "year": "2018",
+   "journal": "Journal of Systems and Software",
+   "volume": "135",
+   "pages": "107--125",
+   "doi": "10.1016/j.jss.2017.09.031"
+  }
+ },
+ "value based test case prioritization for regression testing using genetic algorithms": {
+  "type": "article",
+  "fields": {
+   "author": "Shahzad Ahmed, Farrukh and Majeed, Awais and Ahmed Khan, Tamim",
+   "title": "Value-Based Test Case Prioritization for Regression Testing Using Genetic Algorithms",
+   "year": "2022",
+   "journal": "Computers, Materials \\& Continua",
+   "volume": "74",
+   "number": "1",
+   "pages": "2211--2238",
+   "doi": "10.32604/cmc.2023.032664"
+  }
+ },
+ "test case prioritization for model transformations": {
+  "type": "article",
+  "fields": {
+   "author": "Iqbal, Saqib and Al-Azzoni, Issam",
+   "title": "Test case prioritization for model transformations",
+   "year": "2022",
+   "journal": "Journal of King Saud University - Computer and Information Sciences",
+   "volume": "34",
+   "number": "8",
+   "pages": "6324--6338",
+   "doi": "10.1016/j.jksuci.2021.08.011"
+  }
+ },
+ "a systolic genetic search for reducing the execution cost of regression testing": {
+  "type": "article",
+  "fields": {
+   "author": "Pedemonte, Martín and Luna, Francisco and Alba, Enrique",
+   "title": "A Systolic Genetic Search for reducing the execution cost of regression testing",
+   "year": "2016",
+   "journal": "Applied Soft Computing",
+   "volume": "49",
+   "pages": "1145--1161",
+   "doi": "10.1016/j.asoc.2016.07.018"
+  }
+ },
+ "risk based test case prioritization using a fuzzy expert system": {
+  "type": "article",
+  "fields": {
+   "author": "Hettiarachchi, Charitha and Do, Hyunsook and Choi, Byoungju",
+   "title": "Risk-based test case prioritization using a fuzzy expert system",
+   "year": "2016",
+   "journal": "Information and Software Technology",
+   "volume": "69",
+   "pages": "1--15",
+   "doi": "10.1016/j.infsof.2015.08.008"
+  }
+ },
+ "optimized regression test using test case prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Ansari, Ahlam and Khan, Anam and Khan, Alisha and Mukadam, Konain",
+   "title": "Optimized Regression Test Using Test Case Prioritization",
+   "year": "2016",
+   "journal": "Procedia Computer Science",
+   "volume": "79",
+   "pages": "152--160",
+   "doi": "10.1016/j.procs.2016.03.020"
+  }
+ },
+ "test suite reduction methods that decrease regression testing costs by identifying irreplaceable tests": {
+  "type": "article",
+  "fields": {
+   "author": "Lin, Chu-Ti and Tang, Kai-Wei and Kapfhammer, Gregory M.",
+   "title": "Test suite reduction methods that decrease regression testing costs by identifying irreplaceable tests",
+   "year": "2014",
+   "journal": "Information and Software Technology",
+   "volume": "56",
+   "number": "10",
+   "pages": "1322--1344",
+   "doi": "10.1016/j.infsof.2014.04.013"
+  }
+ },
+ "integrated optimization of test case selection and sequencing for reliability testing of the mainboard of internet backbone routers": {
+  "type": "article",
+  "fields": {
+   "author": "Zhang, Hanxiao and Li, Yan-Fu",
+   "title": "Integrated optimization of test case selection and sequencing for reliability testing of the mainboard of Internet backbone routers",
+   "year": "2022",
+   "journal": "European Journal of Operational Research",
+   "volume": "299",
+   "number": "1",
+   "pages": "183--194",
+   "doi": "10.1016/j.ejor.2021.06.028"
+  }
+ },
+ "empirically evaluating greedy based test suite reduction methods at different levels of test suite complexity": {
+  "type": "article",
+  "fields": {
+   "author": "Lin, Chu-Ti and Tang, Kai-Wei and Wang, Jiun-Shiang and Kapfhammer, Gregory M.",
+   "title": "Empirically evaluating Greedy-based test suite reduction methods at different levels of test suite complexity",
+   "year": "2017",
+   "journal": "Science of Computer Programming",
+   "volume": "150",
+   "pages": "1--25",
+   "doi": "10.1016/j.scico.2017.05.004"
+  }
+ },
+ "on the use of usage patterns from telemetry data for test case prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Anderson, Jeff and Azizi, Maral and Salem, Saeed and Do, Hyunsook",
+   "title": "On the use of usage patterns from telemetry data for test case prioritization",
+   "year": "2019",
+   "journal": "Information and Software Technology",
+   "volume": "113",
+   "pages": "110--130",
+   "doi": "10.1016/j.infsof.2019.05.008"
+  }
+ },
+ "test case prioritization approaches in regression testing a systematic literature review": {
+  "type": "article",
+  "fields": {
+   "author": "Khatibsyarbini, Muhammad and Isa, Mohd Adham and Jawawi, Dayang N.A. and Tumeng, Rooster",
+   "title": "Test case prioritization approaches in regression testing: A systematic literature review",
+   "year": "2018",
+   "journal": "Information and Software Technology",
+   "volume": "93",
+   "pages": "74--93",
+   "doi": "10.1016/j.infsof.2017.08.014"
+  }
+ },
+ "multistrategy improved aquila optimizer for test case prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Chen, Jiali and Zhang, Jiheng and Chen, Xiaojie and Zeng, Chong and Yi, Honghui and Jia, Heming",
+   "title": "Multistrategy Improved Aquila Optimizer for Test Case Prioritization",
+   "year": "2026",
+   "journal": "Computers, Materials \\& Continua",
+   "volume": "88",
+   "number": "2",
+   "pages": "1--10",
+   "doi": "10.32604/cmc.2026.080569"
+  }
+ },
+ "improved test case selection algorithm to reduce time in regression testing": {
+  "type": "article",
+  "fields": {
+   "author": "Ghani, Israr and M. N. Wan-Kadir, Wan and Firdaus Arbain, Adila and Ibrahim, Noraini",
+   "title": "Improved Test Case Selection Algorithm to Reduce Time in Regression Testing",
+   "year": "2022",
+   "journal": "Computers, Materials \\& Continua",
+   "volume": "72",
+   "number": "1",
+   "pages": "635--650",
+   "doi": "10.32604/cmc.2022.025027"
+  }
+ },
+ "an ontology based test case prioritization approach in regression testing": {
+  "type": "article",
+  "fields": {
+   "author": "Hasnain, Muhammad and Ryul Jeong, Seung and Fermi Pasha, Muhammad and Ghani, Imran",
+   "title": "An Ontology Based Test Case Prioritization Approach in Regression Testing",
+   "year": "2020",
+   "journal": "Computers, Materials \\& Continua",
+   "volume": "67",
+   "number": "1",
+   "pages": "1051--1068",
+   "doi": "10.32604/cmc.2021.014686"
+  }
+ },
+ "full modification coverage through automatic similarity based test case selection": {
+  "type": "article",
+  "fields": {
+   "author": "de Oliveira Neto, Francisco G. and Torkar, Richard and Machado, Patrícia D.L.",
+   "title": "Full modification coverage through automatic similarity-based test case selection",
+   "year": "2016",
+   "journal": "Information and Software Technology",
+   "volume": "80",
+   "pages": "124--137",
+   "doi": "10.1016/j.infsof.2016.08.008"
+  }
+ },
+ "test case selection for black box regression testing of database applications": {
+  "type": "article",
+  "fields": {
+   "author": "Rogstad, Erik and Briand, Lionel and Torkar, Richard",
+   "title": "Test case selection for black-box regression testing of database applications",
+   "year": "2013",
+   "journal": "Information and Software Technology",
+   "volume": "55",
+   "number": "10",
+   "pages": "1781--1795",
+   "doi": "10.1016/j.infsof.2013.04.004"
+  }
+ },
+ "model based test case prioritization using an alternating variable method for regression testing of a uml based model": {
+  "type": "article",
+  "fields": {
+   "author": "Shin, Ki-Wook and Lim, Dong-Jin",
+   "title": "Model-based test case prioritization using an alternating variable method for regression testing of a UML-based model",
+   "year": "2020",
+   "journal": "Applied Sciences",
+   "volume": "10",
+   "number": "21",
+   "pages": "7537",
+   "doi": "10.3390/app10217537"
+  }
+ },
+ "test pair selection for test case prioritization in regression testing for ws bpel programs": {
+  "type": "article",
+  "fields": {
+   "author": "Mei, Lijun and Cai, Yan and Jia, Changjiang and Jiang, Bo and Chan, W.K.",
+   "title": "Test pair selection for test case prioritization in regression testing for ws-bpel programs",
+   "year": "2013",
+   "journal": "International Journal of Web Services Research",
+   "volume": "10",
+   "number": "1",
+   "pages": "73--102",
+   "doi": "10.4018/jwsr.2013010104"
+  }
+ },
+ "coverage based regression test case selection minimization and prioritization a case study on an industrial system": {
+  "type": "article",
+  "fields": {
+   "author": "Di Nardo, Daniel and Alshahwan, Nadia and Briand, Lionel and Labiche, Yvan",
+   "title": "Coverage-based regression test case selection, minimization and prioritization: a case study on an industrial system",
+   "year": "2015",
+   "journal": "Software Testing, Verification and Reliability",
+   "volume": "25",
+   "number": "4",
+   "pages": "371--396",
+   "doi": "10.1002/stvr.1572"
+  }
+ },
+ "analyzing model dependencies for rule based regression test selection": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Farooq, Qurat-ul-ann and Lehnert, Steffen and Riebisch, Matthias",
+   "year": "2014",
+   "booktitle": "Modellierung 2014",
+   "series": "Lecture Notes in Informatics",
+   "publisher": "Gesellschaft f{\\\"u}r Informatik",
+   "pages": "305--320",
+   "title": "Analyzing Model Dependencies for Rule-based Regression Test Selection"
+  }
+ },
+ "test case prioritization ant algorithm with faults severity": {
+  "type": "article",
+  "fields": {
+   "author": "Vescan, Andreea and Pintea, Camelia-M and Pop, Petrică C",
+   "title": "Test Case Prioritization---ANT Algorithm With Faults Severity",
+   "year": "2020",
+   "journal": "Logic Journal of the IGPL",
+   "volume": "30",
+   "number": "2",
+   "pages": "277--288",
+   "doi": "10.1093/jigpal/jzaa061"
+  }
+ },
+ "regression test suite minimization using modified artificial ecosystem optimization algorithm": {
+  "type": "article",
+  "fields": {
+   "author": "Verma, Abhishek Singh and Choudhary, Ankur and Tiwari, Shailesh",
+   "year": "2021",
+   "journal": "Journal of Information Technology Management",
+   "volume": "13",
+   "number": "1",
+   "pages": "22--41",
+   "doi": "10.22059/jitm.2021.80023",
+   "title": "Regression Test Suite Minimization Using Modified Artificial Ecosystem Optimization Algorithm"
+  }
+ },
+ "multiobjective test case prioritization using test case effectiveness multicriteria scoring method": {
+  "type": "article",
+  "fields": {
+   "author": "Samad, Ali and Mahdin, Hairulnizam Bin and Kazmi, Rafaqat and Ibrahim, Rosziati and Baharum, Zirawani",
+   "title": "Multiobjective Test Case Prioritization Using Test Case Effectiveness: Multicriteria Scoring Method",
+   "year": "2021",
+   "journal": "Scientific Programming",
+   "volume": "2021",
+   "pages": "1--13",
+   "doi": "10.1155/2021/9988987"
+  }
+ },
+ "machine learning driven test case prioritization approaches for black box software testing": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Lachmann, Remo",
+   "year": "2018",
+   "booktitle": "Proceedings of the European Test and Telemetry Conference (ettc2018)",
+   "pages": "300--309",
+   "doi": "10.5162/ettc2018/12.4",
+   "title": "Machine learning-driven test case prioritization approaches for black-box software testing"
+  }
+ },
+ "bridging the model to code abstraction gap with fuzzy logic in model based regression test selection": {
+  "type": "article",
+  "fields": {
+   "author": "Cazzola, Walter and Ghosh, Sudipto and Al-Refai, Mohammed and Maurina, Gabriele",
+   "title": "Bridging the model-to-code abstraction gap with fuzzy logic in model-based regression test selection",
+   "year": "2021",
+   "journal": "Software and Systems Modeling",
+   "volume": "21",
+   "number": "1",
+   "pages": "207--224",
+   "doi": "10.1007/s10270-021-00899-6"
+  }
+ },
+ "a cost aware test suite minimization approach using tap measure and greedy search algorithm": {
+  "type": "article",
+  "fields": {
+   "author": "Sugave, Shounak and Patil, Suhas and Reddy, B",
+   "title": "A Cost-Aware Test Suite Minimization Approach Using TAP Measure and Greedy Search Algorithm",
+   "year": "2017",
+   "journal": "International Journal of Intelligent Engineering and Systems",
+   "volume": "10",
+   "number": "4",
+   "pages": "60--69",
+   "doi": "10.22266/ijies2017.0831.07"
+  }
+ },
+ "a hybrid approach of clustering and time aware based novel test case prioritization technique": {
+  "type": "article",
+  "fields": {
+   "author": "Chaurasia, Geetanjali and Agarwal, Sonali",
+   "title": "A Hybrid Approach of Clustering and Time-Aware Based Novel Test Case Prioritization Technique",
+   "year": "2016",
+   "journal": "International Journal of Database Theory and Application",
+   "volume": "9",
+   "number": "4",
+   "pages": "23--44",
+   "doi": "10.14257/ijdta.2016.9.4.02"
+  }
+ },
+ "test case prioritization based on fault sensitivity analysis using ranked nsga 2": {
+  "type": "article",
+  "fields": {
+   "author": "Garg, Kamal and Shekhar, Shashi",
+   "title": "Test case prioritization based on fault sensitivity analysis using ranked NSGA-2",
+   "year": "2024",
+   "journal": "International Journal of Information Technology",
+   "volume": "16",
+   "number": "5",
+   "pages": "2875--2881",
+   "doi": "10.1007/s41870-024-01868-0"
+  }
+ },
+ "analysis and assessment of weighted combinatorial criterion for test suite reduction": {
+  "type": "article",
+  "fields": {
+   "author": "Chiang, Chi-Lun and Huang, Chin-Yu and Chiu, Chang-Yu and Chen, Kai-Wen and Lee, Chen-Hua",
+   "title": "Analysis and assessment of weighted combinatorial criterion for test suite reduction",
+   "year": "2021",
+   "journal": "Quality and Reliability Engineering International",
+   "volume": "38",
+   "number": "1",
+   "pages": "358--388",
+   "doi": "10.1002/qre.2984"
+  }
+ },
+ "location based test case prioritization for software embedded in mobile devices using the law of gravitation": {
+  "type": "article",
+  "fields": {
+   "author": "Wang, Xiaolin and Zeng, Hongwei and Gao, Honghao and Miao, Huaikou and Lin, Weiwei",
+   "title": "Location-Based Test Case Prioritization for Software Embedded in Mobile Devices Using the Law of Gravitation",
+   "year": "2019",
+   "journal": "Mobile Information Systems",
+   "volume": "2019",
+   "pages": "1--14",
+   "doi": "10.1155/2019/9083956"
+  }
+ },
+ "an application of adaptive random sequence in test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Zhang, Xiaofang and Chen, Tsong Yueh and Liu, Huai",
+   "year": "2014",
+   "booktitle": "Proceedings of the 26th International Conference on Software Engineering and Knowledge Engineering (SEKE)",
+   "publisher": "Knowledge Systems Institute",
+   "pages": "126--131",
+   "title": "An application of Adaptive Random Sequence in test case prioritization"
+  }
+ },
+ "multi objective adapted binary bat for test suite reduction": {
+  "type": "article",
+  "fields": {
+   "author": "Reda, Nagwa and Hamdy, Abeer and A. Rashed, Essam",
+   "title": "Multi-Objective Adapted Binary Bat for Test Suite Reduction",
+   "year": "2021",
+   "journal": "Intelligent Automation \\& Soft Computing",
+   "volume": "31",
+   "number": "2",
+   "pages": "781--797",
+   "doi": "10.32604/iasc.2022.019669"
+  }
+ },
+ "div tbat algorithm for test suite reduction in software testing": {
+  "type": "article",
+  "fields": {
+   "author": "Rushikesh Sugave, Shounak and Patil, Suhas Haribhau and Eswara Reddy, B.",
+   "title": "DIV-TBAT algorithm for test suite reduction in software testing",
+   "year": "2018",
+   "journal": "IET Software",
+   "volume": "12",
+   "number": "3",
+   "pages": "271--279",
+   "doi": "10.1049/iet-sen.2017.0130"
+  }
+ },
+ "model based test case prioritization using cluster analysis a soft computing approach": {
+  "type": "article",
+  "fields": {
+   "author": "Gökçe, Nida and Belli, Fevzi and Eminli, Mübariz and Dinçer, Bekir Taner",
+   "title": "Model-based test case prioritization using cluster analysis: a soft-computing approach",
+   "year": "2015",
+   "journal": "TURKISH JOURNAL OF ELECTRICAL ENGINEERING \\& COMPUTER SCIENCES",
+   "volume": "23",
+   "pages": "623--640",
+   "doi": "10.3906/elk-1209-109"
+  }
+ },
+ "regression test cases prioritization using clustering and code change relevance": {
+  "type": "article",
+  "fields": {
+   "author": "Haraty, Ramzi A. and Mansour, Nashat and Moukahal, Lama and Khalil, Iman",
+   "title": "Regression Test Cases Prioritization Using Clustering and Code Change Relevance",
+   "year": "2016",
+   "journal": "International Journal of Software Engineering and Knowledge Engineering",
+   "volume": "26",
+   "number": "05",
+   "pages": "733--768",
+   "doi": "10.1142/s0218194016500248"
+  }
+ },
+ "fuzzy expert system based test cases prioritization from uml state machine diagram using risk information": {
+  "type": "article",
+  "fields": {
+   "author": "Rhmann, Wasiur and Saxena, Vipin",
+   "title": "Fuzzy Expert System Based Test Cases Prioritization from UML State Machine Diagram using Risk Information",
+   "year": "2016",
+   "journal": "International Journal of Mathematical Sciences and Computing",
+   "volume": "3",
+   "number": "1",
+   "pages": "17--27",
+   "doi": "10.5815/ijmsc.2017.01.02"
+  }
+ },
+ "similarity based regression test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Wang, Rongcun and Jiang, Shujuan and Chen, Deng",
+   "title": "Similarity-based regression test case prioritization",
+   "year": "2015",
+   "booktitle": "International Conferences on Software Engineering and Knowledge Engineering",
+   "publisher": "KSI Research Inc. and Knowledge Systems Institute Graduate School",
+   "pages": "358--363",
+   "doi": "10.18293/seke2015-115"
+  }
+ },
+ "regression test cases selection for object oriented programs based on affected statements": {
+  "type": "article",
+  "fields": {
+   "author": "Musa, Samaila and Sultan, Abu Bakar Md and Abd-Ghani, Abdul Azim Bin and Baharom, Salmi",
+   "title": "Regression Test Cases selection for Object-Oriented Programs based on Affected Statements",
+   "year": "2015",
+   "journal": "International Journal of Software Engineering and Its Applications",
+   "volume": "9",
+   "number": "10",
+   "pages": "91--108",
+   "doi": "10.14257/ijseia.2015.9.10.10"
+  }
+ },
+ "a systematic literature review on test case prioritization techniques": {
+  "type": "article",
+  "fields": {
+   "author": "Singh, Harendra and Singh, Laxman and Tiwari, Shailesh",
+   "title": "A Systematic Literature Review on Test Case Prioritization Techniques",
+   "year": "2022",
+   "journal": "International Journal of Software Innovation",
+   "volume": "10",
+   "number": "1",
+   "pages": "1--36",
+   "doi": "10.4018/ijsi.312263"
+  }
+ },
+ "a multi objective technique for test suite reduction": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Marchetto, Alessandro and Islam, Md. Mahfuzul and Susi, Angelo and Scanniello, Giuseppe",
+   "year": "2013",
+   "booktitle": "Proceedings of the Eighth International Conference on Software Engineering Advances (ICSEA)",
+   "publisher": "IARIA",
+   "pages": "18--24",
+   "title": "A Multi-Objective Technique for Test Suite Reduction"
+  }
+ },
+ "coverage based clustering and scheduling approach for test case prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "FU, Wenhao and YU, Huiqun and FAN, Guisheng and JI, Xiang",
+   "title": "Coverage-Based Clustering and Scheduling Approach for Test Case Prioritization",
+   "year": "2017",
+   "journal": "IEICE Transactions on Information and Systems",
+   "volume": "E100.D",
+   "number": "6",
+   "pages": "1218--1230",
+   "doi": "10.1587/transinf.2016edp7356"
+  }
+ },
+ "survey on prioritizing test cases in various levels of the software development life cycle": {
+  "type": "article",
+  "fields": {
+   "author": "Nayak, Gayatri and Ray, Mitrabinda",
+   "title": "Survey on Prioritizing Test Cases in Various Levels of the Software Development Life Cycle",
+   "year": "2020",
+   "journal": "International Journal of Information Technology Project Management",
+   "volume": "12",
+   "number": "1",
+   "pages": "1--28",
+   "doi": "10.4018/ijitpm.2021010101"
+  }
+ },
+ "version specific test case prioritization approach based on artificial neural network": {
+  "type": "article",
+  "fields": {
+   "author": "Jahan, Hosney and Feng, Ziliang and Mahmud, S.M. Hasan and Dong, Penglin",
+   "title": "Version specific test case prioritization approach based on artificial neural network",
+   "year": "2019",
+   "journal": "Journal of Intelligent \\& Fuzzy Systems",
+   "volume": "36",
+   "number": "6",
+   "pages": "6181--6194",
+   "doi": "10.3233/jifs-181998"
+  }
+ },
+ "analysis of test case prioritization in regression testing using genetic algorithm": {
+  "type": "article",
+  "fields": {
+   "author": "KumarMishra, Pradipta and K. S. S Pattanaik, B.",
+   "title": "Analysis of test case prioritization in regression testing using genetic algorithm",
+   "year": "2013",
+   "journal": "International Journal of Computer Applications",
+   "volume": "75",
+   "number": "8",
+   "pages": "1--10",
+   "doi": "10.5120/13128-0484"
+  }
+ },
+ "cost cognizant history based prioritization of test case for regression testing": {
+  "type": "article",
+  "fields": {
+   "author": "Tulasiraman, Megala and Kalimuthu, Vivekanandan",
+   "title": "Cost Cognizant History Based Prioritization of Test Case for Regression Testing",
+   "year": "2018",
+   "journal": "International Journal of Intelligent Engineering and Systems",
+   "volume": "11",
+   "number": "1",
+   "pages": "221--228",
+   "doi": "10.22266/ijies2018.0228.23"
+  }
+ },
+ "ants optimization for minimal test case selection and prioritization as to reduce the cost of regression testing": {
+  "type": "article",
+  "fields": {
+   "author": "Sethi, Neha and Rani, Shaveta and Singh, Paramjeet",
+   "title": "Ants Optimization for Minimal Test Case Selection and Prioritization as to Reduce the Cost of Regression Testing",
+   "year": "2014",
+   "journal": "International Journal of Computer Applications",
+   "volume": "100",
+   "number": "17",
+   "pages": "48--54",
+   "doi": "10.5120/17620-8337"
+  }
+ },
+ "an improved deep learning based test case prioritization using deep reinforcement learning": {
+  "type": "article",
+  "fields": {
+   "author": "Shankar, Ramakrishnan and Sridhar, Devarajan",
+   "title": "An Improved Deep Learning Based Test Case Prioritization Using Deep Reinforcement Learning",
+   "year": "2023",
+   "journal": "International Journal of Intelligent Engineering and Systems",
+   "volume": "17",
+   "number": "1",
+   "pages": "771--782",
+   "doi": "10.22266/ijies2024.0229.64"
+  }
+ },
+ "test case prioritization techniques in software regression testing an overview": {
+  "type": "article",
+  "fields": {
+   "author": "et al., Qasim",
+   "title": "Test case prioritization techniques in software regression testing: An overview",
+   "year": "2021",
+   "journal": "International Journal of ADVANCED AND APPLIED SCIENCES",
+   "volume": "8",
+   "number": "5",
+   "pages": "107--121",
+   "doi": "10.21833/ijaas.2021.05.012"
+  }
+ },
+ "regression test suite reduction using an hybrid technique based on bco and genetic algorithm": {
+  "type": "article",
+  "fields": {
+   "author": "Suri, Bharti and Mangal, Isha and Srivastava, Varun",
+   "title": "Regression Test Suite Reduction using an Hybrid Technique Based on BCO And Genetic Algorithm",
+   "year": "2013",
+   "journal": "International Journal of Computer Science and Informatics",
+   "pages": "26--33",
+   "doi": "10.47893/ijcsi.2013.1113"
+  }
+ },
+ "using fuzzy logic in test case prioritization for regression testing programs with assertions": {
+  "type": "article",
+  "fields": {
+   "author": "Alakeel, Ali M.",
+   "title": "Using fuzzy logic in test case prioritization for regression testing programs with assertions",
+   "year": "2014",
+   "journal": "The Scientific World Journal",
+   "volume": "2014",
+   "pages": "1--9",
+   "doi": "10.1155/2014/316014"
+  }
+ },
+ "an environment adaptation agent of reinforcement learning in continuous integration test case prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Li, Zheng and Liu, Jiping and Xu, Shunqing and Liu, Hengyuan and Liu, Yong",
+   "title": "An Environment Adaptation Agent of Reinforcement Learning in Continuous Integration Test Case Prioritization",
+   "year": "2025",
+   "journal": "International Journal of Software Engineering and Knowledge Engineering",
+   "volume": "36",
+   "number": "02",
+   "pages": "311--341",
+   "doi": "10.1142/s0218194025500792"
+  }
+ },
+ "a new effective test case prioritization for regression testing based on prioritization algorithm": {
+  "type": "article",
+  "fields": {
+   "author": "Muthusamy, Thillaikarasi and K, Seetharaman.",
+   "title": "A New Effective Test Case Prioritization for Regression Testing based on Prioritization Algorithm",
+   "year": "2014",
+   "journal": "International Journal of Applied Information Systems",
+   "volume": "6",
+   "number": "7",
+   "pages": "21--26",
+   "doi": "10.5120/ijais14-451081"
+  }
+ },
+ "test suite reduction using hgs based heuristic approach": {
+  "type": "article",
+  "fields": {
+   "author": "Gladston, Angelin and Nehemiah, H. Khanna and Narayanasamy, P. and Kannan, A.",
+   "year": "2015",
+   "journal": "Computing and Informatics",
+   "volume": "34",
+   "pages": "1113--1132",
+   "title": "Test Suite Reduction Using HGS Based Heuristic Approach"
+  }
+ },
+ "a novel test case prioritization method based on problems of numerical software code statement defect prediction": {
+  "type": "article",
+  "fields": {
+   "author": "Shao, Yuanxun and Liu, Bin and Wang, Shihai and Xiao, Peng",
+   "title": "A novel test case prioritization method based on problems of numerical software code statement defect prediction",
+   "year": "2020",
+   "journal": "Eksploatacja i Niezawodność -- Maintenance and Reliability",
+   "volume": "22",
+   "number": "3",
+   "pages": "419--431",
+   "doi": "10.17531/ein.2020.3.4"
+  }
+ },
+ "functional requirement based test case prioritization in regression testing a systematic literature review": {
+  "type": "article",
+  "fields": {
+   "author": "Hasnain, Muhammad and Pasha, Muhammad Fermi and Ghani, Imran and Jeong, Seung Ryul",
+   "title": "Functional Requirement-Based Test Case Prioritization in Regression Testing: A Systematic Literature Review",
+   "year": "2021",
+   "journal": "SN Computer Science",
+   "volume": "2",
+   "number": "6",
+   "articleno": "421",
+   "doi": "10.1007/s42979-021-00821-3"
+  }
+ },
+ "trend application of machine learning in test case prioritization a review on techniques": {
+  "type": "article",
+  "fields": {
+   "author": "Khatibsyarbini, Muhammad and Isa, Mohd Adham and Jawawi, Dayang N. A. and Shafie, Muhammad Luqman Mohd and Wan-Kadir, Wan Mohd Nasir and Hamed, Haza Nuzly Abdull and Suffian, Muhammad Dhiauddin Mohamed",
+   "title": "Trend application of machine learning in test case prioritization: A review on techniques",
+   "year": "2021",
+   "journal": "IEEE Access",
+   "volume": "9",
+   "pages": "166262--166282",
+   "doi": "10.1109/access.2021.3135508"
+  }
+ },
+ "on the search for industry relevant regression testing research": {
+  "type": "article",
+  "fields": {
+   "author": "Ali, Nauman bin and Engström, Emelie and Taromirad, Masoumeh and Mousavi, Mohammad Reza and Minhas, Nasir Mehmood and Helgesson, Daniel and Kunze, Sebastian and Varshosaz, Mahsa",
+   "title": "On the search for industry-relevant regression testing research",
+   "year": "2019",
+   "journal": "Empirical Software Engineering",
+   "volume": "24",
+   "number": "4",
+   "pages": "2020--2055",
+   "doi": "10.1007/s10664-018-9670-1"
+  }
+ },
+ "a survey on different approaches for software test case prioritization": {
+  "type": "article",
+  "fields": {
+   "author": "Mukherjee, Rajendrani and Patnaik, K. Sridhar",
+   "title": "A survey on different approaches for software test case prioritization",
+   "year": "2021",
+   "journal": "Journal of King Saud University - Computer and Information Sciences",
+   "volume": "33",
+   "number": "9",
+   "pages": "1041--1054",
+   "doi": "10.1016/j.jksuci.2018.09.005"
+  }
+ },
+ "a systematic literature study of regression test case prioritization approaches": {
+  "type": "article",
+  "fields": {
+   "author": "Dahiya, Omdev and Solanki, Kamna",
+   "title": "A systematic literature study of regression test case prioritization approaches",
+   "year": "2018",
+   "journal": "International Journal of Engineering \\& Technology",
+   "volume": "7",
+   "number": "4",
+   "pages": "2184",
+   "doi": "10.14419/ijet.v7i4.15805"
+  }
+ },
+ "effective regression test case selection a systematic literature review": {
+  "type": "article",
+  "fields": {
+   "author": "Kazmi, Rafaqut and Jawawi, Dayang N. A. and Mohamad, Radziah and Ghani, Imran",
+   "year": "2017",
+   "journal": "ACM Computing Surveys",
+   "volume": "50",
+   "number": "2",
+   "articleno": "29",
+   "pages": "29:1--29:32",
+   "doi": "10.1145/3057269",
+   "title": "Effective regression test case selection: A systematic literature review"
+  }
+ },
+ "systematic literature review on test case selection and prioritization a tertiary study": {
+  "type": "article",
+  "fields": {
+   "author": "Singhal, Shweta and Jatana, Nishtha and Suri, Bharti and Misra, Sanjay and Fernandez-Sanz, Luis",
+   "title": "Systematic literature review on test case selection and prioritization: A tertiary study",
+   "year": "2021",
+   "journal": "Applied Sciences",
+   "volume": "11",
+   "number": "24",
+   "pages": "12121",
+   "doi": "10.3390/app112412121"
+  }
+ }
+}

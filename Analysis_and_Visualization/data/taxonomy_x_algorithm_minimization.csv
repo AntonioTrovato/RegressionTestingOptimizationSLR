@@ -1,0 +1,12 @@
+taxonomy_class,new_class,Heuristic / greedy,Meta-heuristic,Exact / math. programming,Program analysis,Clustering,IR / NLP,Machine learning,LLM
+Coverage-Based,0,6,9,1,1,0,0,1,1
+Delta-based,0,0,0,0,0,0,0,0,0
+Context-based,0,0,0,0,0,0,0,0,0
+Logic-based,0,0,0,0,0,0,0,0,0
+Invariant-based,0,0,0,0,0,0,0,0,0
+Requirement-Based,0,1,2,0,1,0,2,0,0
+Model-Based,0,0,0,0,0,0,0,0,0
+Cost-Aware,0,4,17,0,1,1,2,0,0
+Distribution-Based,0,1,2,0,0,3,0,0,0
+Others,0,1,0,0,0,2,0,0,0
+Similarity-based,1,0,0,0,0,1,0,0,0

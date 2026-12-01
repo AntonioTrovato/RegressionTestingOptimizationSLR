@@ -1,0 +1,60 @@
+INDUSTRIAL COLLABORATION (column "industrial collaboration" in DataExtraction.xlsx)
+
+Definition: 1 = at least one author affiliated with a company or corporate research lab, OR the paper states that the work was done with/at/for an industrial partner (system, data or test suites provided by a company and/or company engineers involved). 0 otherwise. Public datasets released by companies (Paint Control, IOF/ROL, GSDTSR), funding grants and non-company research institutes do not count.
+
+Borderline decisions to double-check (pdf number: decision / reason):
+
+[30] 1  History-based dynamic test case prioritization for requirement properties in regression te
+      unnamed industrial system (CPMISS), test team input
+[59] 1  Test case prioritization based on requirement correlations
+      unnamed industrial web app case study, little detail
+[61] 1  Scalable and Accurate Test Case Prioritization in Continuous Integration Contexts
+      Huawei grant + design choices invoked by industry partner; public data
+[85] 0  Requirement dependencies-based formal approach for test case prioritization in regression 
+      0: Accenture grant only
+[94] 0  Combining Code and Requirements Coverage with Execution Cost for Test Suite Reduction
+      0: FBK
+[109] 0  Test Case Prioritization Using Requirements-Based Clustering
+      set to 0 (Capstone, harmonised with 111)
+[111] 0  A Systematic Requirements and Risks-Based Test Case Prioritization Using a Fuzzy Expert Sy
+      0: Capstone system, no company mentioned
+[137] 0  Prioritizing Test Cases for Regression Testing of Location-Based Services: Metrics, Techni
+      0: CCF-Tencent fund only
+[147] 0  Reinforcement Learning for Test Case Prioritization
+      0: Huawei grant only
+[148] 1  A combined fault diagnosis and test case selection assistant for automotive end-of-line te
+      unnamed automotive manufacturer experts; evaluation on prototype
+[149] 0  Machine Learning Regression Techniques for Test Case Prioritization in Continuous Integrat
+      0: no affiliations in extracted text
+[153] 0  A Multi-Objective Technique to Prioritize Test Cases
+      0: FBK
+[154] 1  Multi-perspective Regression Test Prioritization for Time-Constrained Environments
+      Simula author; unnamed company test team (5 engineers)
+[160] 0  Evaluating Search-Based Software Microbenchmark Prioritization
+      0: Simula
+[180] 1  Advanced Crowdsourced Test Report Prioritization Based on Adaptive Strategy
+      co-author at Beijing Aerospace Automatic Control Institute (CASC, state-owned)
+[190] 0  Risk-based test case prioritization using a fuzzy expert system
+      set to 0 (Capstone, harmonised with 111)
+[192] 0  Test suite reduction methods that decrease regression testing costs by identifying irrepla
+      0: Institute for Information Industry (non-profit)
+[202] 1  Test case selection for black-box regression testing of database applications
+      Norwegian Tax Department (public agency, not a company)
+[220] 1  Model-based test case prioritization using an alternating variable method for regression t
+      Kia Motor Corporation UML models; involvement not stated
+[244] 1  Coverage‐based regression test case selection, minimization and prioritization: a case stu
+      first author worked at the company owning NoiseGen
+[248] 1  Analyzing Model Dependencies for Rule-based Regression Test Selection.
+      MOPS joint academic-industrial project, no company named
+[279] 0  Location-Based Test Case Prioritization for Software Embedded in Mobile Devices Using the 
+      0: unnamed real industrial chip-testing project, no partner stated
+[287] 1  Model-based test case prioritization using cluster analysis: a soft-computing approach
+      ISELTA built with ISIK Touristik; company role in study unclear
+[309] 0  A Multi-Objective Technique for Test Suite Reduction
+      0: FBK research institute
+[328] 1  Cost Cognizant History Based Prioritization of Test Case for Regression Testing
+      Versionsquare Pvt Ltd app; involvement not stated
+[346] 0  An Environment Adaptation Agent of Reinforcement Learning in Continuous Integration Test C
+      0: no affiliations in extracted text
+[352] 0  A New Effective Test Case Prioritization for Regression Testing based on Prioritization Al
+      0: no affiliations in extracted text

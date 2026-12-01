@@ -1,0 +1,7 @@
+size_class,upper_bound_loc,studies
+Small (<=2 KLOC),2000,9
+Intermediate (2-8 KLOC),8000,9
+Medium (8-32 KLOC),32000,16
+Large (32-128 KLOC),128000,20
+Very large (128-512 KLOC),512000,15
+Beyond very large (>512 KLOC),,9

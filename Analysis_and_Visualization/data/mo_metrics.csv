@@ -1,0 +1,12 @@
+metric_category,studies,multi_objective_studies
+APFD and variants,11,24
+APFDc (cost-cognizant),4,24
+"Fault detection (counts, rates, loss)",11,24
+Safety / inclusiveness,1,24
+Suite size / reduction,7,24
+Coverage,6,24
+Time / cost,16,24
+"Prediction quality (P/R/F1, accuracy)",3,24
+MO quality indicator,3,24
+Other,6,24
+Statistical test / effect size,3,24

@@ -1,0 +1,85 @@
+{
+ "analyzing model dependencies for rule based regression test selection": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Farooq, Qurat-ul-ann and Lehnert, Steffen and Riebisch, Matthias",
+   "year": "2014",
+   "booktitle": "Modellierung 2014",
+   "series": "Lecture Notes in Informatics",
+   "publisher": "Gesellschaft f{\\\"u}r Informatik",
+   "pages": "305--320",
+   "title": "Analyzing Model Dependencies for Rule-based Regression Test Selection"
+  }
+ },
+ "regression test suite minimization using modified artificial ecosystem optimization algorithm": {
+  "type": "article",
+  "fields": {
+   "author": "Verma, Abhishek Singh and Choudhary, Ankur and Tiwari, Shailesh",
+   "year": "2021",
+   "journal": "Journal of Information Technology Management",
+   "volume": "13",
+   "number": "1",
+   "pages": "22--41",
+   "doi": "10.22059/jitm.2021.80023",
+   "title": "Regression Test Suite Minimization Using Modified Artificial Ecosystem Optimization Algorithm"
+  }
+ },
+ "machine learning driven test case prioritization approaches for black box software testing": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Lachmann, Remo",
+   "year": "2018",
+   "booktitle": "Proceedings of the European Test and Telemetry Conference (ettc2018)",
+   "pages": "300--309",
+   "doi": "10.5162/ettc2018/12.4",
+   "title": "Machine learning-driven test case prioritization approaches for black-box software testing"
+  }
+ },
+ "an application of adaptive random sequence in test case prioritization": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Zhang, Xiaofang and Chen, Tsong Yueh and Liu, Huai",
+   "year": "2014",
+   "booktitle": "Proceedings of the 26th International Conference on Software Engineering and Knowledge Engineering (SEKE)",
+   "publisher": "Knowledge Systems Institute",
+   "pages": "126--131",
+   "title": "An application of Adaptive Random Sequence in test case prioritization"
+  }
+ },
+ "a multi objective technique for test suite reduction": {
+  "type": "inproceedings",
+  "fields": {
+   "author": "Marchetto, Alessandro and Islam, Md. Mahfuzul and Susi, Angelo and Scanniello, Giuseppe",
+   "year": "2013",
+   "booktitle": "Proceedings of the Eighth International Conference on Software Engineering Advances (ICSEA)",
+   "publisher": "IARIA",
+   "pages": "18--24",
+   "title": "A Multi-Objective Technique for Test Suite Reduction"
+  }
+ },
+ "test suite reduction using hgs based heuristic approach": {
+  "type": "article",
+  "fields": {
+   "author": "Gladston, Angelin and Nehemiah, H. Khanna and Narayanasamy, P. and Kannan, A.",
+   "year": "2015",
+   "journal": "Computing and Informatics",
+   "volume": "34",
+   "pages": "1113--1132",
+   "title": "Test Suite Reduction Using HGS Based Heuristic Approach"
+  }
+ },
+ "effective regression test case selection a systematic literature review": {
+  "type": "article",
+  "fields": {
+   "author": "Kazmi, Rafaqut and Jawawi, Dayang N. A. and Mohamad, Radziah and Ghani, Imran",
+   "year": "2017",
+   "journal": "ACM Computing Surveys",
+   "volume": "50",
+   "number": "2",
+   "articleno": "29",
+   "pages": "29:1--29:32",
+   "doi": "10.1145/3057269",
+   "title": "Effective regression test case selection: A systematic literature review"
+  }
+ }
+}

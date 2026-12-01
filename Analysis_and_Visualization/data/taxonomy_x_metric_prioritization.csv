@@ -1,0 +1,19 @@
+taxonomy_class,new_class,APFD and variants,APFDc (cost-cognizant),Coverage-rate (APxC),"Fault detection (counts, rates, loss)",Safety / inclusiveness,Suite size / reduction,Coverage,Time / cost,"Prediction quality (P/R/F1, accuracy)",Other
+Coverage-Based,0,23,6,7,6,1,4,2,15,2,6
+Model-Based,0,6,0,1,2,0,0,0,4,0,2
+Requirement-Based,0,11,2,2,3,0,1,1,3,2,4
+Probability-Based,0,6,0,0,0,0,1,0,3,1,2
+Distribution-Based,0,4,1,1,1,1,1,0,2,1,2
+Human-Based (Clustering),0,0,0,0,0,0,0,0,0,0,0
+Human-Based (Non-Clustering),0,2,0,0,0,0,0,0,1,0,0
+History-Based,0,26,9,1,11,0,3,1,19,7,6
+Cost-Aware,0,16,6,2,6,1,5,3,12,2,5
+Others,0,1,1,0,2,0,1,1,0,1,3
+Graph-walk,0,2,0,0,1,0,1,0,1,1,0
+Modification-based,0,2,0,0,1,0,1,0,1,2,0
+Similarity-based,1,6,0,0,1,0,0,0,3,1,1
+Risk-based,1,3,0,0,0,0,0,0,0,0,0
+Information Retrieval-based,1,4,0,0,0,0,0,0,2,2,0
+Combinatorial-based,1,2,0,1,0,0,0,0,1,0,0
+Input-based,1,0,0,0,1,0,0,0,0,0,0
+Location-based,1,1,1,0,0,0,0,0,0,0,0

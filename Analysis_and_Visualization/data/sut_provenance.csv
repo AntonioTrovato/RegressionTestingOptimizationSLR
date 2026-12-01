@@ -1,0 +1,20 @@
+problem,source,studies
+minimization,SIR,18
+minimization,Defects4J,3
+minimization,Industrial / Proprietary,6
+minimization,Other Public Repository,13
+minimization,Toy / illustrative example,7
+selection,SIR,4
+selection,Industrial / Proprietary,15
+selection,Public industrial dataset,2
+selection,Other Public Repository,21
+selection,Toy / illustrative example,6
+selection,Not reported,1
+prioritization,SIR,26
+prioritization,Defects4J,11
+prioritization,Apache Projects,10
+prioritization,Industrial / Proprietary,34
+prioritization,Public industrial dataset,16
+prioritization,Other Public Repository,74
+prioritization,Toy / illustrative example,29
+prioritization,Not reported,1

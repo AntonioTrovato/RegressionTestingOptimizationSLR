@@ -1,0 +1,16 @@
+step,details,output
+1. Search,"IEEE Xplore 251, ACM DL 77,
+ScienceDirect 305, Scopus 670
+2013 -- June 2026",1303 records
+2. Duplicate removal,-27 duplicates,1276 studies
+3. Inclusion / exclusion,"INC on title/abstract: 718
+EXC-1..EXC-4",237 studies
+4. Classification,PS / SR / SLR,237 studies
+5. Snowballing,"backward + forward (OpenAlex)
+4812 unique candidates",+127 -> 364 studies
+6. Full-text check,"pre-2013 54, no full text 17,
+non-English 3, duplicates 26, other 2",262 studies
+7. Quality appraisal,"FDQ = mean(IDQ, CDQ) >= 0.5
+-72 studies",190 studies (180 PS)
+"8. Data extraction
+& synthesis","extraction form, close coding","RQ1, RQ2"
